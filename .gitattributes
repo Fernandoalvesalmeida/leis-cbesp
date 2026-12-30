@@ -1,0 +1,7 @@
+# Snapshots oficiais: preservar bytes, codificação e quebras de linha para SHA-256.
+/_fonte/**/*.pdf binary
+*.pdf binary
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.svg text eol=lf

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="240" viewBox="0 0 1180 240" role="img" aria-label="Progresso do acervo CBESP">
+  <rect width="100%" height="100%" fill="#0d1117"/>
+  <text x="24" y="42" fill="#e6edf3" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Progresso — CBESP 2026</text>
+  <text x="24" y="68" fill="#8b949e" font-family="system-ui, sans-serif" font-size="13">
+    58 / 58 documentos convertidos · 1.110 páginas de PDF
+  </text>
+  <rect x="24" y="92" width="1132" height="18" rx="9" fill="#21262d"/>
+  <rect x="24" y="92" width="1132" height="18" rx="9" fill="#3fb950"/>
+  <text x="24" y="142" fill="#e6edf3" font-family="system-ui, sans-serif" font-size="14">
+    Decretos: 1 · Instruções Técnicas: 57 · Partes: 16 · IT 34: ausente no acervo
+  </text>
+  <text x="24" y="168" fill="#8b949e" font-family="system-ui, sans-serif" font-size="12">
+    Markdown: 3.382.898 bytes · Fonte PDF: 72.700.959 bytes · Gerado em 2026-12-23
+  </text>
+</svg>

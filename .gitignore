@@ -1,0 +1,13 @@
+# PDFs originais e índices: ficam em _fonte/ para conferência local e não são versionados.
+# Para versionar os 72,7 MB de PDF, remova a linha "_fonte/".
+_fonte/
+_indice/
+_referencias/
+_log*.txt
+.DS_Store
+scripts/bin/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.pytest_cache/

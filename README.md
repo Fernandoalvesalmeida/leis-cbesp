@@ -1,0 +1,162 @@
+# Legislação do Corpo de Bombeiros Militar de São Paulo em Markdown
+
+Acervo de **58 documentos** da legislação do Corpo de Bombeiros Militar do Estado de São Paulo
+(CBPMESP): **1 decreto** (Decreto nº 69.118, de 9 de dezembro de 2024) e **57 instruções
+técnicas** (IT 01 a 45, incluindo partes e versões de 2025/2026 e sem data). Todos foram
+convertidos de PDFs locais para Markdown com cabeçalho YAML, mantendo a referência ao PDF
+original e o SHA-256 de cada arquivo.
+
+> [!IMPORTANT]
+> Os textos têm caráter informativo e **não substituem a publicação no Diário Oficial**. São
+> conversões automáticas de PDF, incluindo OCR de páginas escaneadas. Confira sempre a fonte
+> indicada no cabeçalho antes de citar. Onde a leitura automática perdeu conteúdo visual ou
+> exigiu adivinhação, a pendência deve ser resolvida contra o PDF em `_fonte/`.
+
+## O que está aqui
+
+| Caminho | Conteúdo |
+| --- | --- |
+| `estaduais/SP/decretos/2024/` | Decreto nº 69.118/2024, que institui o Regulamento de Segurança Contra Incêndios das edificações e áreas de risco no Estado de São Paulo. |
+| `reguladores/cbesp/instrucoes-tecnicas/<ano|nao-datado>/` | Instruções Técnicas do CBPMESP, com partes numeradas quando o PDF traz mais de uma. |
+| `_fonte/` | Cópia dos 58 PDFs originais, no mesmo caminho relativo do Markdown. São 72.700.959 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
+| `index.json` | Inventário dos 58 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
+| `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
+| `COBERTURA.md` | Contagem por tipo/ano e o que ficou fora do escopo. |
+| `PROGRESSO.md` | Registro de execução, validações e pendências. |
+| `progresso.svg` | Barra de progresso gerada a partir do `index.json`. |
+
+## Estrutura
+
+```
+leis-cbesp/
+├── README.md
+├── LICENSE
+├── COBERTURA.md
+├── PROGRESSO.md
+├── progresso.svg
+├── index.json
+├── .gitignore
+├── .gitattributes
+├── estaduais/
+│   └── SP/
+│       └── decretos/
+│           └── 2024/
+│               └── decreto-69118-2024-12-09-idcbesp0001.md
+├── reguladores/
+│   └── cbesp/
+│       └── instrucoes-tecnicas/
+│           ├── 2025/
+│           │   └── it-01-2025-03-20-idcbesp0002.md
+│           ├── 2026/
+│           │   ├── it-08-2026-parte-1-idcbesp0009.md
+│           │   └── ... (IT 08 parte 2, IT 14, IT 23, IT 24, IT 25 partes 1-5, IT 33, IT 35, IT 36, IT 45)
+│           └── nao-datado/
+│               ├── it-02 ... it-13
+│               ├── it-15 partes 1-9
+│               ├── it-16 ... it-32
+│               ├── it-37 ... it-44
+│               └── it-45
+├── _fonte/                         # PDFs originais (ignorado pelo Git por padrão)
+│   ├── estaduais/SP/decretos/2024/...
+│   └── reguladores/cbesp/instrucoes-tecnicas/...
+└── scripts/
+    ├── comum.py
+    ├── normalizar.py
+    ├── plano.py
+    ├── progresso.py
+    └── relatorio.py
+```
+
+As pastas `estaduais/SP/resolucoes/2026/`, `leis-ordinarias/` e `leis-complementares/` estão
+reservadas para a próxima rodada, quando houver PDFs; nesta entrega só existem os documentos
+cujo PDF foi fornecido.
+
+## Formato dos arquivos
+
+Todo Markdown tem front matter YAML e, no corpo, o título em `#` seguido do texto da norma:
+
+```markdown
+---
+titulo: "Instrução Técnica IT 08/2026 — Segurança Estrutural Contra Incêndio — Parte 1: Requisitos Gerais"
+uf: "SP"
+tipo: "Instrução Técnica"
+numero: "08"
+data: ""
+ano: "2026"
+ementa: "Segurança Estrutural Contra Incêndio — Parte 1: Requisitos Gerais"
+situacao: "Em vigor"
+revogada: false
+versao_texto: "original"
+publicacao: ""
+fonte: "PDF local fornecido pelo usuário"
+arquivo: "reguladores/cbesp/instrucoes-tecnicas/2026/IT-08-Parte_1.pdf"
+baixado_em: 2026-12-23
+---
+# Instrução Técnica IT 08/2026 — ...
+```
+
+Campos:
+
+- `titulo`, `tipo`, `numero`, `data`, `versao_texto`, `fonte` e `baixado_em` existem em todos;
+- `uf` é `"SP"`; `ano` só aparece quando a fonte dá o ano;
+- `data` fica vazia quando a fonte não informa a data completa;
+- `arquivo` é o caminho relativo do PDF em `_fonte/`, com barras normais;
+- `situacao` e `revogada` registram a situação indicada no documento; `revogada: false` é o padrão;
+- `ementa` é a descrição curta usada em índices e relatórios.
+
+A ordem dos campos é a definida em `scripts/normalizar.py` (`ORDEM_CAMPOS`), e o vocabulário
+canônico de tipos está em `CANONICO` em `scripts/comum.py`.
+
+## Convenções de nome
+
+- Markdown do decreto: `decreto-<n>-<aaaa-mm-dd>-idcbesp<sequencia>.md`.
+- Markdown de IT: `it-<n>[-<parte>]-<aaaa|nao-datado>-idcbesp<sequencia>.md`.
+- O sufixo `idcbesp<sequencia>` é sequencial no catálogo (`idcbesp0001`…`idcbesp0058`) e não
+  repete dentro do repositório.
+- `_fonte/` espelha o caminho relativo do Markdown e mantém o nome original do PDF.
+- Páginas de PDF sem data vão para `nao-datado/`; versões de 2025/2026 vão para a pasta do ano.
+
+## Fontes e integridade
+
+- `fonte: "PDF local fornecido pelo usuário"` em todos os documentos.
+- O PDF original está em `_fonte/` no mesmo caminho relativo; o SHA-256 está em `index.json`.
+- A conversão remove cabeçalhos/rodapés de página e numeração de página, preserva o texto
+  corrido e a estrutura de artigos/incisos quando o PDF a expõe.
+- `versao_texto: "original"` indica que o texto é a transcrição do PDF fornecido, sem
+  consolidação legal posterior.
+- O decreto 69.118/2024 é a norma-âncora do acervo; as ITs são atos infralegais que a
+  aplicam.
+
+## Cobertura e progresso
+
+- **58 documentos**: 1 decreto + 57 instruções técnicas.
+- **1.110 páginas** nos PDFs; **3.243.873 caracteres** de texto convertido.
+- **42 ITs sem data**, **14 de 2026**, **1 de 2025** e **1 decreto de 2024**.
+- Partes: IT 08/2026 em 2 partes, IT 15 sem data em 9 partes, IT 25/2026 em 5 partes.
+- O IT 34 não consta nos PDFs fornecidos; a numeração salta de 33 para 35.
+- `COBERTURA.md` detalha contagens e pendências; `PROGRESSO.md` registra as validações.
+
+## Uso
+
+```bash
+# conferir a estrutura sem gravar nada
+python3 -I scripts/normalizar.py
+python3 -I scripts/progresso.py --conferir
+python3 -I scripts/relatorio.py --conferir
+
+# aplicar normalização de cabeçalhos (com backup/versionamento no Git)
+python3 -I scripts/normalizar.py --aplicar
+```
+
+Os scripts são leitura por padrão; `--aplicar` grava. Abra qualquer Markdown diretamente ou
+publique a pasta no GitHub; não há build nem dependência externa.
+
+Para versionar também os PDFs, remova a linha `_fonte/` do `.gitignore`. São 72.700.959 bytes
+(≈ 69,3 MiB), o que é viável em um repositório, mas o padrão do repositório de referência é
+manter `_fonte/` fora do versionamento e conferir localmente.
+
+## Licença
+
+O código em `scripts/` é licenciado sob MIT, ver `LICENSE`. Os textos das normas são atos
+oficiais do poder público e, nos termos do art. 8º, I, da Lei nº 9.610/98, não são objeto de
+proteção autoral. A licença MIT não se aplica aos textos.
