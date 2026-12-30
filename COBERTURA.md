@@ -2,7 +2,7 @@
 
 Gerado por `scripts/relatorio.py` a partir de `index.json`. Números de documentos Markdown convertidos.
 
-Gerado em **2026-12-30**. Acervo: **58 documentos**, **1.110 páginas** de PDF e **3.244.083 caracteres** de texto convertido.
+Gerado em **2026-12-30**. Acervo: **58 documentos**, **1.110 páginas** de PDF e **3.244.088 caracteres** de texto convertido.
 
 ## Resumo
 

@@ -24,6 +24,7 @@ original e o SHA-256 de cada arquivo.
 | `index.json` | Inventário dos 58 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
 | `assets/` | Imagem de capa do repositório (`banner-leis-cbesp.webp`). |
 | `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
+| `MANUAL.md` | Manual completo: para que serve cada diretório e cada arquivo, formato, consulta e manutenção. |
 | `COBERTURA.md` | Contagem por tipo/ano e o que ficou fora do escopo. |
 | `PROGRESSO.md` | Registro de execução, validações e pendências. |
 | `progresso.svg` | Barra de progresso gerada a partir do `index.json`. |
@@ -130,7 +131,7 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 ## Cobertura e progresso
 
 - **58 documentos**: 1 decreto + 57 instruções técnicas.
-- **1.110 páginas** nos PDFs; **3.244.083 caracteres** de texto convertido.
+- **1.110 páginas** nos PDFs; **3.244.088 caracteres** de texto convertido.
 - **56 ITs de 2026**, **1 de 2025** e **1 decreto de 2024**.
 - Partes: IT 08/2026 em 2 partes, IT 15/2026 em 9 partes, IT 25/2026 em 5 partes.
 - O IT 34 não consta nos PDFs fornecidos; a numeração salta de 33 para 35.

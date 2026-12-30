@@ -22,8 +22,8 @@ Atualizado em **2026-12-30**.
 | Decretos | 1 |
 | Documentos com parte | 16 |
 | Páginas de PDF | 1.110 |
-| Caracteres convertidos | 3.244.083 |
-| Bytes de Markdown | 3.383.570 |
+| Caracteres convertidos | 3.244.088 |
+| Bytes de Markdown | 3.386.016 |
 | Bytes de PDF em `_fonte/` | 72.700.959 |
 
 ## Registro

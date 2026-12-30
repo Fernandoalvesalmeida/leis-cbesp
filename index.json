@@ -6,7 +6,7 @@
   "total_documentos": 58,
   "total_pdf": 58,
   "total_paginas": 1110,
-  "total_chars": 3244083,
+  "total_chars": 3244088,
   "documentos": [
     {
       "id": "idcbesp0001",
@@ -719,14 +719,14 @@
       "numero": "35",
       "ano": "2026",
       "data": "",
-      "titulo": "Instrução Técnica IT 35 — Túnel Rodoviário",
+      "titulo": "Instrução Técnica IT 35/2026 — Túnel Rodoviário",
       "ementa": "Túnel Rodoviário",
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-35-2026-idcbesp0048.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-35.pdf",
       "paginas": 14,
-      "chars": 48375,
+      "chars": 48380,
       "sha256_pdf": "e178099cbde1ecdd471fc4943926bd96874213fab6509baa65e2ae0780eeb60c",
-      "sha256_md": "ae29b2e84452a627912c2625f980376c9a8ad8f2ddd092f6cdd4af01d1228414"
+      "sha256_md": "ada898b5bb69ccd072b685b976e353f79ab4709e753a604c49a9b36e8dea2e3b"
     },
     {
       "id": "idcbesp0049",
