@@ -1,6 +1,6 @@
 # Progresso — CBESP 2026
 
-Gerado por `scripts/progresso.py` em **2026-12-23**.
+Atualizado em **2026-12-30**.
 
 ## Status
 
@@ -22,13 +22,14 @@ Gerado por `scripts/progresso.py` em **2026-12-23**.
 | Decretos | 1 |
 | Documentos com parte | 16 |
 | Páginas de PDF | 1.110 |
-| Caracteres convertidos | 3.243.873 |
-| Bytes de Markdown | 3.382.898 |
+| Caracteres convertidos | 3.244.083 |
+| Bytes de Markdown | 3.383.570 |
 | Bytes de PDF em `_fonte/` | 72.700.959 |
 
 ## Registro
 
 - 2026-12-23: construção do acervo CBESP a partir dos PDFs da pasta 2026; conversão, `_fonte`, `index.json`, relatórios e validação local.
+- 2026-12-30: correção de ano — as 42 ITs antes classificadas como não datadas são de 2026; arquivos movidos para `2026/`, títulos e `index.json` atualizados.
 
 ## Próximos passos
 

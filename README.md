@@ -2,7 +2,7 @@
 
 Acervo de **58 documentos** da legislação do Corpo de Bombeiros Militar do Estado de São Paulo
 (CBPMESP): **1 decreto** (Decreto nº 69.118, de 9 de dezembro de 2024) e **57 instruções
-técnicas** (IT 01 a 45, incluindo partes e versões de 2025/2026 e sem data). Todos foram
+técnicas** (IT 01 a 45, incluindo partes; IT 01/2025 e as demais de 2026). Todos foram
 convertidos de PDFs locais para Markdown com cabeçalho YAML, mantendo a referência ao PDF
 original e o SHA-256 de cada arquivo.
 
@@ -17,7 +17,7 @@ original e o SHA-256 de cada arquivo.
 | Caminho | Conteúdo |
 | --- | --- |
 | `estaduais/SP/decretos/2024/` | Decreto nº 69.118/2024, que institui o Regulamento de Segurança Contra Incêndios das edificações e áreas de risco no Estado de São Paulo. |
-| `reguladores/cbesp/instrucoes-tecnicas/<ano|nao-datado>/` | Instruções Técnicas do CBPMESP, com partes numeradas quando o PDF traz mais de uma. |
+| `reguladores/cbesp/instrucoes-tecnicas/<ano>/` | Instruções Técnicas do CBPMESP, com partes numeradas quando o PDF traz mais de uma. |
 | `_fonte/` | Cópia dos 58 PDFs originais, no mesmo caminho relativo do Markdown. São 72.700.959 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
 | `index.json` | Inventário dos 58 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
 | `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
@@ -47,15 +47,12 @@ leis-cbesp/
 │       └── instrucoes-tecnicas/
 │           ├── 2025/
 │           │   └── it-01-2025-03-20-idcbesp0002.md
-│           ├── 2026/
-│           │   ├── it-08-2026-parte-1-idcbesp0009.md
-│           │   └── ... (IT 08 parte 2, IT 14, IT 23, IT 24, IT 25 partes 1-5, IT 33, IT 35, IT 36, IT 45)
-│           └── nao-datado/
+│           └── 2026/
 │               ├── it-02 ... it-13
 │               ├── it-15 partes 1-9
 │               ├── it-16 ... it-32
 │               ├── it-37 ... it-44
-│               └── it-45
+│               └── ... (IT 08 parte 2, IT 14, IT 23, IT 24, IT 25 partes 1-5, IT 33, IT 35, IT 36, IT 45)
 ├── _fonte/                         # PDFs originais (ignorado pelo Git por padrão)
 │   ├── estaduais/SP/decretos/2024/...
 │   └── reguladores/cbesp/instrucoes-tecnicas/...
@@ -110,11 +107,11 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 ## Convenções de nome
 
 - Markdown do decreto: `decreto-<n>-<aaaa-mm-dd>-idcbesp<sequencia>.md`.
-- Markdown de IT: `it-<n>[-<parte>]-<aaaa|nao-datado>-idcbesp<sequencia>.md`.
+- Markdown de IT: `it-<n>-<aaaa>[-parte-<p>]-idcbesp<sequencia>.md`.
 - O sufixo `idcbesp<sequencia>` é sequencial no catálogo (`idcbesp0001`…`idcbesp0058`) e não
   repete dentro do repositório.
 - `_fonte/` espelha o caminho relativo do Markdown e mantém o nome original do PDF.
-- Páginas de PDF sem data vão para `nao-datado/`; versões de 2025/2026 vão para a pasta do ano.
+- As ITs vão para a pasta do ano da versão (2025 ou 2026); `data` fica vazia quando o PDF não traz a data completa.
 
 ## Fontes e integridade
 
@@ -130,9 +127,9 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 ## Cobertura e progresso
 
 - **58 documentos**: 1 decreto + 57 instruções técnicas.
-- **1.110 páginas** nos PDFs; **3.243.873 caracteres** de texto convertido.
-- **42 ITs sem data**, **14 de 2026**, **1 de 2025** e **1 decreto de 2024**.
-- Partes: IT 08/2026 em 2 partes, IT 15 sem data em 9 partes, IT 25/2026 em 5 partes.
+- **1.110 páginas** nos PDFs; **3.244.083 caracteres** de texto convertido.
+- **56 ITs de 2026**, **1 de 2025** e **1 decreto de 2024**.
+- Partes: IT 08/2026 em 2 partes, IT 15/2026 em 9 partes, IT 25/2026 em 5 partes.
 - O IT 34 não consta nos PDFs fornecidos; a numeração salta de 33 para 35.
 - `COBERTURA.md` detalha contagens e pendências; `PROGRESSO.md` registra as validações.
 
