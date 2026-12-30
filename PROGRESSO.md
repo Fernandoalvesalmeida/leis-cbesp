@@ -29,6 +29,7 @@ Atualizado em **2026-12-30**.
 ## Registro
 
 - 2026-12-23: construção do acervo CBESP a partir dos PDFs da pasta 2026; conversão, `_fonte`, `index.json`, relatórios e validação local.
+- 2026-12-30: fonte oficial atualizada para a Consulta de Legislação do CBPMESP (cbaplang.corpodebombeiros.sp.gov.br) em todos os documentos e imagem de capa incluída no README.
 - 2026-12-30: correção de ano — as 42 ITs antes classificadas como não datadas são de 2026; arquivos movidos para `2026/`, títulos e `index.json` atualizados.
 
 ## Próximos passos

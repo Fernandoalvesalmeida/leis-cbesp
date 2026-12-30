@@ -1,5 +1,7 @@
 # Legislação do Corpo de Bombeiros Militar de São Paulo em Markdown
 
+![Legislação do Corpo de Bombeiros Militar de São Paulo](assets/banner-leis-cbesp.webp)
+
 Acervo de **58 documentos** da legislação do Corpo de Bombeiros Militar do Estado de São Paulo
 (CBPMESP): **1 decreto** (Decreto nº 69.118, de 9 de dezembro de 2024) e **57 instruções
 técnicas** (IT 01 a 45, incluindo partes; IT 01/2025 e as demais de 2026). Todos foram
@@ -20,6 +22,7 @@ original e o SHA-256 de cada arquivo.
 | `reguladores/cbesp/instrucoes-tecnicas/<ano>/` | Instruções Técnicas do CBPMESP, com partes numeradas quando o PDF traz mais de uma. |
 | `_fonte/` | Cópia dos 58 PDFs originais, no mesmo caminho relativo do Markdown. São 72.700.959 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
 | `index.json` | Inventário dos 58 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
+| `assets/` | Imagem de capa do repositório (`banner-leis-cbesp.webp`). |
 | `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
 | `COBERTURA.md` | Contagem por tipo/ano e o que ficou fora do escopo. |
 | `PROGRESSO.md` | Registro de execução, validações e pendências. |
@@ -85,7 +88,7 @@ situacao: "Em vigor"
 revogada: false
 versao_texto: "original"
 publicacao: ""
-fonte: "PDF local fornecido pelo usuário"
+fonte: "https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta"
 arquivo: "reguladores/cbesp/instrucoes-tecnicas/2026/IT-08-Parte_1.pdf"
 baixado_em: 2026-12-23
 ---
@@ -115,7 +118,7 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 
 ## Fontes e integridade
 
-- `fonte: "PDF local fornecido pelo usuário"` em todos os documentos.
+- `fonte: "https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta"` em todos os documentos.
 - O PDF original está em `_fonte/` no mesmo caminho relativo; o SHA-256 está em `index.json`.
 - A conversão remove cabeçalhos/rodapés de página e numeração de página, preserva o texto
   corrido e a estrutura de artigos/incisos quando o PDF a expõe.

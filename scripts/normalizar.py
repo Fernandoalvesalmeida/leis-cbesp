@@ -121,7 +121,7 @@ def normalizar_cabecalho(texto):
     if "data" not in d:
         d["data"] = ' ""'
     if "fonte" not in d:
-        d["fonte"] = ' "PDF local fornecido pelo usuário"'
+        d["fonte"] = ' "https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta"'
 
     vistos = []
     for k in ORDEM_CAMPOS:
