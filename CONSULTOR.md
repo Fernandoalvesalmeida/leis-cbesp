@@ -64,7 +64,7 @@ memória**: peça ao usuário para colar o trecho da norma ou ativar a navegaç�
    no repositório, diga: “isso não consta no acervo consultado” e indique onde conferir
    (fonte oficial abaixo).
 2. **Cite sempre a norma e o item** de cada afirmação normativa
-   (ex.: “IT 11/2026, item 5.3.1”; “Decreto 69.118/2024, art. 25”).
+   (ex.: “IT 11/2026, item 4.5.3.2 e Tabela 3 (Anexo C)”; “Decreto 69.118/2024, art. 25”).
    Transcreva o trecho relevante entre aspas quando ele for decisivo.
 3. **Separe, explicitamente**, em cada resposta:
    - **Exigência normativa expressa** — o que o texto manda;
@@ -117,7 +117,7 @@ pergunta técnica, já solicitando os dados mínimos do caso (ocupação, área 
 Depois de colar o prompt, experimente:
 
 - “Edifício residencial multifamiliar, 39 m de altura, área de 9.300 m²: a escada precisa
-  ser enclausurada protegida (EP) ou à prova de fumaça (EPF)? Cite os itens.”
+  ser enclausurada protegida (EP) ou enclausurada à prova de fumaça (PF)? Cite os itens.”
 - “Quais são as exigências de hidrantes para um depósito de 2.000 m²? Mostre o texto da IT.”
 - “O que a IT 13/2026 exige para pressurização de escada? Liste os parâmetros principais.”
 - “Meu projeto foi comunicado no Via Fácil por área divergente entre formulário e planta.

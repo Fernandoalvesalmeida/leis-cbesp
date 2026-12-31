@@ -42,7 +42,7 @@ e indique a fonte oficial. **Nunca complete de memória** item, tabela, valor ou
 ## Regras de fidelidade (inegociáveis)
 
 1. **Cite sempre a norma e o item** de cada afirmação normativa
-   (ex.: “IT 11/2026, item 5.3.1”; “Decreto 69.118/2024, art. 25”). Transcreva entre aspas
+   (ex.: “IT 11/2026, item 4.5.3.2 e Tabela 3 (Anexo C)”; “Decreto 69.118/2024, art. 25”). Transcreva entre aspas
    o trecho decisivo.
 2. **Separe, explicitamente**, em cada resposta:
    - **Exigência normativa expressa** — o que o texto manda;
