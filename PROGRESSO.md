@@ -11,7 +11,7 @@ Atualizado em **2026-12-30**.
 - [x] QA: 58 arquivos, 0 sem front matter, 0 colisões de nome.
 - [x] `index.json` com 58 documentos e hashes.
 - [ ] Resoluções e leis ordinárias/complementares (sem PDF local).
-- [ ] Validação final no GitHub/Muse.
+- [x] Validação final no GitHub (repositório público leis-cbesp).
 
 ## Medições
 

@@ -24,7 +24,7 @@ acervo com scripts ou ferramentas de IA.
 - **1110 páginas** de PDF convertidas e **3.244.088 caracteres** de texto.
 - **IT 01/2025** e **56 documentos de IT de 2026** (IT 02 a 45, exceto a IT 34, ausente do acervo).
 - Fonte oficial de consulta registrada em todos os documentos: a Consulta de Legislação do CBPMESP (endereço acima).
-- Os PDFs originais **não** são versionados: ficam na pasta local `_fonte/`, fora do Git (ver seção 5).
+- Os PDFs originais **não** são versionados: ficam na pasta local `_fonte/`, fora do Git (ver seção 3).
 
 ## 2. Árvore do repositório
 

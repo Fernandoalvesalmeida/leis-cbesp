@@ -63,7 +63,7 @@ def main(conferir=False):
         "- [x] QA: 58 arquivos, 0 sem front matter, 0 colisões de nome.",
         f"- [x] `index.json` com {mil(len(docs))} documentos e hashes.",
         "- [ ] Resoluções e leis ordinárias/complementares (sem PDF local).",
-        "- [ ] Validação final no GitHub/Muse.",
+        "- [x] Validação final no GitHub (repositório público leis-cbesp).",
         "",
         "## Medições",
         "",

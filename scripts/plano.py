@@ -22,7 +22,7 @@ CATEGORIAS = {
     "instrucoes-tecnicas": {
         "pasta": "reguladores/cbesp/instrucoes-tecnicas",
         "tipo": "Instrução Técnica",
-        "descricao": "Instruções Técnicas do CBPMESP, com partes e versões 2025/2026/não datadas.",
+        "descricao": "Instruções Técnicas do CBPMESP, com partes e versões 2025/2026.",
     },
 }
 
