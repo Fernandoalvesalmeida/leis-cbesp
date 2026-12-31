@@ -24,10 +24,19 @@ original e o SHA-256 de cada arquivo.
 | `index.json` | Inventário dos 58 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
 | `assets/` | Imagem de capa do repositório (`banner-leis-cbesp.webp`). |
 | `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
+| `CONSULTOR.md` | Prompt pronto para transformar uma IA em consultora especialista nesta legislação, usando este repositório como fonte principal. |
+| `AGENTS.md` | Instruções equivalentes para agentes de terminal (lidas automaticamente ao clonar). |
 | `MANUAL.md` | Manual completo: para que serve cada diretório e cada arquivo, formato, consulta e manutenção. |
 | `COBERTURA.md` | Contagem por tipo/ano e o que ficou fora do escopo. |
 | `PROGRESSO.md` | Registro de execução, validações e pendências. |
 | `progresso.svg` | Barra de progresso gerada a partir do `index.json`. |
+
+## Usar com IA (consultor especialista)
+
+Quer consultar esta legislação com uma IA? Copie o prompt de [`CONSULTOR.md`](CONSULTOR.md)
+e cole no seu chat de IA: ela passa a responder como consultora especialista do CBPMESP,
+consultando este repositório como fonte principal e citando norma e item. Em agentes de
+terminal, basta clonar — o [`AGENTS.md`](AGENTS.md) já traz as instruções.
 
 ## Estrutura
 

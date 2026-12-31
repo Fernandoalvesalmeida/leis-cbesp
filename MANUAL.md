@@ -32,6 +32,8 @@ acervo com scripts ou ferramentas de IA.
 leis-cbesp/
 ├── README.md                  # página principal
 ├── MANUAL.md                  # este manual
+├── CONSULTOR.md               # prompt de consultor especialista para IA
+├── AGENTS.md                  # instruções para agentes de terminal
 ├── COBERTURA.md               # contagens e lacunas do acervo
 ├── PROGRESSO.md               # registro de execução e medições
 ├── LICENSE                    # licença MIT dos scripts
@@ -79,6 +81,8 @@ leis-cbesp/
 | Arquivo | Para que serve |
 | --- | --- |
 | `README.md` | Página principal do repositório no GitHub. Apresenta o acervo, a imagem de capa, a estrutura de pastas, o formato dos arquivos, as convenções de nome, a fonte oficial e os números de cobertura. É o primeiro arquivo que um visitante lê. |
+| `CONSULTOR.md` | Prompt pronto para copiar e colar em um chat de IA, transformando-a em consultora especialista na legislação do CBPMESP com este repositório como fonte principal e obrigatória; traz instruções de uso, exemplos e limitações. |
+| `AGENTS.md` | Instruções equivalentes para agentes de terminal (Claude Code, Codex, Gemini CLI etc.), lidas automaticamente ao clonar o repositório: como consultar o acervo, regras de fidelidade e manutenção. |
 | `MANUAL.md` | Este manual. Explica cada diretório e cada arquivo, o formato dos documentos, como consultar e como manter o acervo. |
 | `COBERTURA.md` | Relatório de cobertura gerado por `scripts/relatorio.py` a partir do `index.json`: contagem por categoria e por ano, tabela de ITs com partes e páginas, e o que ficou fora do escopo (resoluções, leis, IT 34). Serve para saber, de relance, o que o acervo tem e o que falta. |
 | `PROGRESSO.md` | Registro de execução do acervo: status das etapas (inventário, conversão, QA), medições (documentos, páginas, caracteres, bytes) e o histórico de construção/correções com datas. Serve como diário de manutenção. |
