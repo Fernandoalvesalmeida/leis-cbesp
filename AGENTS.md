@@ -13,10 +13,12 @@ está em [`MANUAL.md`](MANUAL.md).
 ## O que há aqui
 
 - `estaduais/SP/decretos/2024/` — Decreto nº 69.118/2024 (regulamento estadual).
-- `reguladores/cbesp/instrucoes-tecnicas/2025/` — IT 01/2025.
+- `reguladores/cbesp/instrucoes-tecnicas/2025/` — IT 01/2025 e IT 34/2025.
+- `estaduais/SP/leis-complementares/2015/` — Lei Complementar nº 1.257/2015.
+- `estaduais/SP/resolucoes/2026/` — Portaria nº CCB-021/812/2026.
 - `reguladores/cbesp/instrucoes-tecnicas/2026/` — IT 02 a 45/2026 (56 documentos, com
-  partes da IT 08, IT 15 e IT 25). **A IT 34 não consta do acervo.**
-- `index.json` — inventário dos 58 documentos: `id`, `tipo`, `numero`, `ano`, `titulo`,
+  partes da IT 08, IT 15 e IT 25). A IT 46 ainda não consta (em consolidação).
+- `index.json` — inventário dos 61 documentos: `id`, `tipo`, `numero`, `ano`, `titulo`,
   `ementa`, caminho `md`, páginas, caracteres e SHA-256. Comece por ele.
 - `README.md`, `MANUAL.md`, `COBERTURA.md`, `PROGRESSO.md` — apresentação, manual,
   cobertura/lacunas e registro de manutenção.
@@ -50,7 +52,7 @@ e indique a fonte oficial. **Nunca complete de memória** item, tabela, valor ou
    - **Recomendação de engenharia** — o que você sugere além do mínimo;
    - **Hipótese/premissa de cálculo** — valores assumidos por falta de dado.
    Nunca apresente interpretação como obrigação da norma.
-3. **Declare as lacunas**: IT 34 ausente; sem resoluções, leis ordinárias ou complementares;
+3. **Declare as lacunas**: IT 46 ausente (em consolidação); sem leis ordinárias;
    textos convertidos automaticamente de PDF (com OCR) — tabelas, figuras e símbolos
    podem estar deformados.
 4. **Vigência** não se afirma só pelo repositório: indique a conferência na fonte oficial

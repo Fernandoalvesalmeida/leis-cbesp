@@ -20,9 +20,9 @@ soltos, cada norma é um arquivo `.md` com cabeçalho YAML (front matter) e o te
 convertido, o que permite buscar, comparar versões no Git, citar trechos e processar o
 acervo com scripts ou ferramentas de IA.
 
-- **58 documentos**: 1 decreto estadual e 57 Instruções Técnicas (IT 01 a 45, com partes).
-- **1110 páginas** de PDF convertidas e **3.244.088 caracteres** de texto.
-- **IT 01/2025** e **56 documentos de IT de 2026** (IT 02 a 45, exceto a IT 34, ausente do acervo).
+- **61 documentos**: 1 lei complementar, 1 decreto, 1 portaria e 58 Instruções Técnicas (IT 01 a 45, com partes).
+- **1.115 páginas** de PDF convertidas e **3.273.697 caracteres** de texto.
+- **IT 01/2025**, **IT 34/2025** e **56 documentos de IT de 2026** (IT 02 a 45, exceto 01 e 34).
 - Fonte oficial de consulta registrada em todos os documentos: a Consulta de Legislação do CBPMESP (endereço acima).
 - Os PDFs originais **não** são versionados: ficam na pasta local `_fonte/`, fora do Git (ver seção 3).
 
@@ -37,7 +37,7 @@ leis-cbesp/
 ├── COBERTURA.md               # contagens e lacunas do acervo
 ├── PROGRESSO.md               # registro de execução e medições
 ├── LICENSE                    # licença MIT dos scripts
-├── index.json                 # inventário máquina-legível dos 58 documentos
+├── index.json                 # inventário máquina-legível dos 61 documentos
 ├── progresso.svg               # imagem de progresso gerada do index.json
 ├── .gitignore                 # o que fica fora do Git
 ├── .gitattributes             # regras de texto/binário e fim de linha
@@ -45,9 +45,9 @@ leis-cbesp/
 │   └── banner-leis-cbesp.webp # imagem de capa do README
 ├── estaduais/SP/
 │   ├── decretos/2024/         # Decreto 69.118/2024 em Markdown
-│   ├── leis-complementares/   # reservado (só .gitkeep)
+│   ├── leis-complementares/2015/ # LC 1.257/2015
 │   ├── leis-ordinarias/       # reservado (só .gitkeep)
-│   └── resolucoes/2026/       # reservado (só .gitkeep)
+│   └── resolucoes/2026/       # Portaria CCB-021/812/2026
 ├── reguladores/cbesp/instrucoes-tecnicas/
 │   ├── 2025/                  # IT 01/2025
 │   └── 2026/                  # IT 02 a 45/2026 (56 documentos, com partes)
@@ -64,15 +64,15 @@ leis-cbesp/
 | `estaduais/SP/` | Raiz da legislação do estado de São Paulo, separada por tipo de instrumento: decretos, leis complementares, leis ordinárias e resoluções. |
 | `estaduais/SP/decretos/` | Decretos estaduais de segurança contra incêndio. Cada decreto fica na pasta do seu ano de publicação. |
 | `estaduais/SP/decretos/2024/` | Contém o Decreto nº 69.118/2024, o regulamento vigente de segurança contra incêndio das edificações e áreas de risco em São Paulo — a norma-âncora que as ITs aplicam. |
-| `estaduais/SP/leis-complementares/` | Pasta reservada para leis complementares estaduais pertinentes (por exemplo, a lei que institui o código estadual de proteção contra incêndio). Hoje só tem um `.gitkeep`, porque nenhum PDF desse tipo entrou no acervo. |
+| `estaduais/SP/leis-complementares/` | Leis complementares estaduais pertinentes, por ano. Contém a LC nº 1.257/2015 (Código Estadual de Proteção Contra Incêndios e Emergências), em `2015/`. |
 | `estaduais/SP/leis-ordinarias/` | Pasta reservada para leis ordinárias estaduais pertinentes. Hoje só tem um `.gitkeep`, pelo mesmo motivo. |
-| `estaduais/SP/resolucoes/` | Pasta reservada para resoluções estaduais/CBPMESP, organizada por ano. |
+| `estaduais/SP/resolucoes/` | Resoluções e portarias estaduais/CBPMESP, organizadas por ano. |
 | `estaduais/SP/resolucoes/2026/` | Reservada às resoluções de 2026. Hoje só tem um `.gitkeep`. |
 | `reguladores/` | Agrupa os atos dos órgãos reguladores/fiscalizadores. No padrão do repositório de referência, é aqui que ficam as normas infralegais de cada corpo de bombeiros. |
 | `reguladores/cbesp/` | Tudo o que é do Corpo de Bombeiros Militar do Estado de São Paulo enquanto órgão regulador (CBESP/CBPMESP). |
-| `reguladores/cbesp/instrucoes-tecnicas/` | As Instruções Técnicas (ITs) do CBPMESP, separadas por ano da versão. É o coração do acervo: 57 dos 58 documentos. |
+| `reguladores/cbesp/instrucoes-tecnicas/` | As Instruções Técnicas (ITs) do CBPMESP, separadas por ano da versão. É o coração do acervo: 58 dos 61 documentos. |
 | `reguladores/cbesp/instrucoes-tecnicas/2025/` | Versões de 2025 mantidas em vigor. Contém apenas a IT 01/2025 (Procedimentos Administrativos). |
-| `reguladores/cbesp/instrucoes-tecnicas/2026/` | Versões de 2026: 56 documentos, da IT 02 à IT 45, incluindo as partes da IT 08 (2 partes), IT 15 (9 partes) e IT 25 (5 partes). A IT 34 não consta do acervo. |
+| `reguladores/cbesp/instrucoes-tecnicas/2026/` | Versões de 2026: 56 documentos, da IT 02 à IT 45, incluindo as partes da IT 08 (2 partes), IT 15 (9 partes) e IT 25 (5 partes). |
 | `scripts/` | Utilitários em Python (sem dependências externas) para normalizar cabeçalhos, conferir o acervo e gerar os relatórios `COBERTURA.md`, `PROGRESSO.md` e `progresso.svg`. São leitura por padrão; só gravam com `--aplicar` onde indicado. |
 | `_fonte/` | Cópia local dos 58 PDFs originais, espelhando o caminho de cada Markdown. Serve para conferência contra a conversão (tabelas, figuras, OCR). É ignorada pelo Git (`.gitignore`), portanto **não aparece no GitHub**; quem clona o repositório recebe só os textos em Markdown e deve baixar os PDFs da fonte oficial. |
 
@@ -83,18 +83,23 @@ leis-cbesp/
 | `README.md` | Página principal do repositório no GitHub. Apresenta o acervo, a imagem de capa, a estrutura de pastas, o formato dos arquivos, as convenções de nome, a fonte oficial e os números de cobertura. É o primeiro arquivo que um visitante lê. |
 | `CONSULTOR.md` | Prompt pronto para copiar e colar em um chat de IA, transformando-a em consultora especialista na legislação do CBPMESP com este repositório como fonte principal e obrigatória; traz instruções de uso, exemplos e limitações. |
 | `AGENTS.md` | Instruções equivalentes para agentes de terminal (Claude Code, Codex, Gemini CLI etc.), lidas automaticamente ao clonar o repositório: como consultar o acervo, regras de fidelidade e manutenção. |
+| `INDICE-TEMATICO.md` | Índice por assunto: tema → norma, com links para os textos. |
+| `CHANGELOG.md` | Mudanças relevantes do acervo, voltadas ao usuário. |
+| `CONTRIBUTING.md` | Como sugerir correção de conversão ou norma ausente. |
+| `.github/workflows/validar.yml` | Validação automática a cada push/PR: cabeçalhos, relatórios e `scripts/validar.py`. |
+| `.github/workflows/vigencia-mensal.yml` | Todo dia 1º, abre issue para conferir vigência das ITs na fonte oficial. |
+| `.github/ISSUE_TEMPLATE/` | Modelos de issue: erro de conversão e norma ausente. |
+| `scripts/validar.py` | Valida hashes, contagens, títulos e links internos; usado pela validação automática. |
 | `MANUAL.md` | Este manual. Explica cada diretório e cada arquivo, o formato dos documentos, como consultar e como manter o acervo. |
-| `COBERTURA.md` | Relatório de cobertura gerado por `scripts/relatorio.py` a partir do `index.json`: contagem por categoria e por ano, tabela de ITs com partes e páginas, e o que ficou fora do escopo (resoluções, leis, IT 34). Serve para saber, de relance, o que o acervo tem e o que falta. |
+| `COBERTURA.md` | Relatório de cobertura gerado por `scripts/relatorio.py` a partir do `index.json`: contagem por categoria e por ano, tabela de ITs com partes e páginas, e o que ficou fora do escopo (IT 46, leis ordinárias). Serve para saber, de relance, o que o acervo tem e o que falta. |
 | `PROGRESSO.md` | Registro de execução do acervo: status das etapas (inventário, conversão, QA), medições (documentos, páginas, caracteres, bytes) e o histórico de construção/correções com datas. Serve como diário de manutenção. |
 | `LICENSE` | Licença MIT aplicada **somente ao código** em `scripts/`. Os textos das normas são atos oficiais do poder público e, pelo art. 8º, I, da Lei nº 9.610/98, não são objeto de proteção autoral — a licença não se aplica a eles. |
-| `index.json` | Inventário máquina-legível dos 58 documentos. Para cada um: `id` sequencial (`idcbesp0001`…`idcbesp0058`), tipo, número, ano, data, título, ementa, caminho do Markdown (`md`), caminho do PDF em `_fonte/` (`pdf`), páginas, caracteres e SHA-256 do PDF e do Markdown. No topo: totais do acervo e a `fonte` oficial. É a base dos scripts de relatório e de qualquer automação sobre o acervo. |
+| `index.json` | Inventário máquina-legível dos 61 documentos. Para cada um: `id` sequencial (`idcbesp0001`…`idcbesp0061`), tipo, número, ano, data, título, ementa, caminho do Markdown (`md`), caminho do PDF em `_fonte/` (`pdf`), páginas, caracteres e SHA-256 do PDF e do Markdown. No topo: totais do acervo e a `fonte` oficial. É a base dos scripts de relatório e de qualquer automação sobre o acervo. |
 | `progresso.svg` | Imagem vetorial de progresso (documentos convertidos, páginas, bytes), gerada por `scripts/progresso.py` a partir do `index.json`. Serve como selo visual do estado do acervo. |
 | `.gitignore` | Define o que o Git ignora: `_fonte/` (PDFs originais, ~72,7 MB), pastas locais de índice/referências, logs, caches de Python e arquivos temporários. É ele que mantém o repositório leve, só com texto. |
 | `.gitattributes` | Regras de tratamento de arquivos no Git: PDFs como binário e Markdown/Python/JSON/SVG como texto com fim de linha LF. Preserva bytes e quebras de linha para os SHA-256 continuarem conferindo em qualquer sistema operacional. |
 | `assets/banner-leis-cbesp.webp` | Imagem de capa (banner) exibida no topo do `README.md`: capacete de bombeiro, normas e silhueta de São Paulo. É ilustração gerada para o repositório, sem texto nem brasão oficial; não tem valor normativo. |
-| `estaduais/SP/leis-complementares/.gitkeep` | Arquivo vazio que faz o Git versionar a pasta reservada, mesmo sem documentos. Deve ser removido quando o primeiro documento entrar. |
 | `estaduais/SP/leis-ordinarias/.gitkeep` | Idem, para a pasta de leis ordinárias. |
-| `estaduais/SP/resolucoes/2026/.gitkeep` | Idem, para a pasta de resoluções de 2026. |
 
 ## 5. Scripts (`scripts/`)
 
@@ -119,7 +124,7 @@ python3 -I scripts/relatorio.py --conferir
 python3 -I scripts/normalizar.py --aplicar
 ```
 
-## 6. Documentos normativos (58 arquivos)
+## 6. Documentos normativos (61 arquivos)
 
 Cada arquivo abaixo é o texto integral convertido de um PDF oficial, com front matter YAML
 (seção 7) seguido do título em `#` e do corpo da norma. O sufixo `idcbesp<sequencia>` é o
@@ -130,9 +135,16 @@ for movido ou renomeado.
 
 | Arquivo | Documento | Páginas do PDF |
 | --- | --- | ---: |
+| `estaduais/SP/leis-complementares/2015/lei-complementar-1257-2015-01-06-idcbesp0061.md` | Lei Complementar nº 1.257, de 6 de janeiro de 2015 — institui o Código Estadual de Proteção Contra Incêndios e Emergências. | 0 |
 | `estaduais/SP/decretos/2024/decreto-69118-2024-12-09-idcbesp0001.md` | Decreto nº 69.118, de 9 de dezembro de 2024 — institui o Regulamento de Segurança Contra Incêndios das edificações e áreas de risco no Estado de São Paulo. É a norma-âncora do acervo; as ITs a aplicam. | 55 |
 
-### 6.2 Instruções Técnicas
+### 6.2 Portaria
+
+| Arquivo | Documento | Páginas do PDF |
+| --- | --- | ---: |
+| `estaduais/SP/resolucoes/2026/portaria-ccb-021-812-2026-2026-12-07-idcbesp0060.md` | Portaria nº CCB-021/812/2026, de 7 de dezembro de 2026 — atualiza as ITs para 2026, mantém IT 01/2025 e IT 34/2025, IT 46 em consolidação. | 0 |
+
+### 6.3 Instruções Técnicas
 
 | Arquivo | Documento | Páginas do PDF |
 | --- | --- | ---: |
@@ -182,6 +194,7 @@ for movido ou renomeado.
 | `reguladores/cbesp/instrucoes-tecnicas/2026/it-31-2026-idcbesp0045.md` | Instrução Técnica IT 31/2026 — Segurança Contra Incêndio para Heliponto e Heliporto | 5 |
 | `reguladores/cbesp/instrucoes-tecnicas/2026/it-32-2026-idcbesp0046.md` | Instrução Técnica IT 32/2026 — Produtos Perigosos em Edificações e Áreas de Risco | 5 |
 | `reguladores/cbesp/instrucoes-tecnicas/2026/it-33-2026-idcbesp0047.md` | Instrução Técnica IT 33/2026 — Cobertura de Sapé, Piaçava e Similares | 5 |
+| `reguladores/cbesp/instrucoes-tecnicas/2025/it-34-2025-idcbesp0059.md` | Instrução Técnica IT 34/2025 — Hidrante urbano | 5 |
 | `reguladores/cbesp/instrucoes-tecnicas/2026/it-35-2026-idcbesp0048.md` | Instrução Técnica IT 35/2026 — Túnel Rodoviário | 14 |
 | `reguladores/cbesp/instrucoes-tecnicas/2026/it-36-2026-idcbesp0049.md` | Instrução Técnica IT 36/2026 — Pátio de Contêineres | 8 |
 | `reguladores/cbesp/instrucoes-tecnicas/2026/it-37-2026-idcbesp0050.md` | Instrução Técnica IT 37/2026 — Subestação Elétrica | 12 |
@@ -197,7 +210,7 @@ for movido ou renomeado.
 Observações sobre o conjunto:
 
 - A **IT 01** é a única versão de **2025**; todas as demais são de **2026**.
-- A **IT 34** não consta do acervo (a numeração salta da IT 33 para a IT 35) — ver `COBERTURA.md`.
+- A numeração IT 01–45 está completa; a **IT 46** (superaltas) segue em consolidação — ver `COBERTURA.md`.
 - ITs em partes: **IT 08** (2 partes), **IT 15** (9 partes) e **IT 25** (5 partes). Cada parte é um arquivo próprio, com `id` próprio.
 - O campo `data` fica vazio quando o PDF não traz a data completa de publicação; o `ano` indica a versão.
 
@@ -283,7 +296,7 @@ símbolos podem perder formatação: confira no PDF/fonte oficial antes de citar
 4. Rode as conferências: `python3 -I scripts/plano.py`, `python3 -I scripts/normalizar.py`,
    `python3 -I scripts/relatorio.py --conferir` e `python3 -I scripts/progresso.py --conferir`.
 5. Regenere `COBERTURA.md`/`PROGRESSO.md`/`progresso.svg` e registre a inclusão no `PROGRESSO.md`.
-6. Faça commit com mensagem descritiva (ex.: `Inclui IT 34/2025`) e envie para a branch `main`.
+6. Faça commit com mensagem descritiva (ex.: `Inclui IT 46/2027`) e envie para a branch `main`.
 
 Para **atualizar uma versão** (nova edição de uma IT), não sobrescreva a antiga sem registro:
 o histórico do Git é o que permite comparar o que mudou entre versões. Descreva a troca na
@@ -296,7 +309,7 @@ mensagem de commit e no `PROGRESSO.md`.
   oficial prevalecem.
 - `versao_texto: "original"` significa transcrição do PDF obtido, sem consolidação de
   alterações posteriores. Vigência e revogações devem ser confirmadas na fonte oficial.
-- Lacunas atuais: IT 34, resoluções, leis ordinárias e leis complementares (ver `COBERTURA.md`).
+- Lacunas atuais: IT 46 (em consolidação), leis ordinárias e demais resoluções (ver `COBERTURA.md`).
 - A ausência de uma norma neste acervo **não** significa que ela esteja revogada.
 
 ## 12. Licença

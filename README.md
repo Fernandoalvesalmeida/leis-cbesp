@@ -2,9 +2,9 @@
 
 ![Legislação do Corpo de Bombeiros Militar de São Paulo](assets/banner-leis-cbesp.webp)
 
-Acervo de **58 documentos** da legislação do Corpo de Bombeiros Militar do Estado de São Paulo
-(CBPMESP): **1 decreto** (Decreto nº 69.118, de 9 de dezembro de 2024) e **57 instruções
-técnicas** (IT 01 a 45, incluindo partes; IT 01/2025 e as demais de 2026). Todos foram
+Acervo de **61 documentos** da legislação do Corpo de Bombeiros Militar do Estado de São Paulo
+(CBPMESP): **1 lei complementar** (LC nº 1.257/2015), **1 decreto** (Decreto nº 69.118, de 9 de dezembro de 2024), **1 portaria** (Portaria nº CCB-021/812/2026) e **58 instruções
+técnicas** (IT 01 a 45, incluindo partes; IT 01/2025 e IT 34/2025, demais de 2026). Todos foram
 convertidos de PDFs locais para Markdown com cabeçalho YAML, mantendo a referência ao PDF
 original e o SHA-256 de cada arquivo.
 
@@ -20,12 +20,15 @@ original e o SHA-256 de cada arquivo.
 | --- | --- |
 | `estaduais/SP/decretos/2024/` | Decreto nº 69.118/2024, que institui o Regulamento de Segurança Contra Incêndios das edificações e áreas de risco no Estado de São Paulo. |
 | `reguladores/cbesp/instrucoes-tecnicas/<ano>/` | Instruções Técnicas do CBPMESP, com partes numeradas quando o PDF traz mais de uma. |
-| `_fonte/` | Cópia dos 58 PDFs originais, no mesmo caminho relativo do Markdown. São 72.700.959 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
-| `index.json` | Inventário dos 58 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
+| `_fonte/` | Cópia dos arquivos-fonte originais, no mesmo caminho relativo do Markdown. São 73.236.186 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
+| `index.json` | Inventário dos 61 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
 | `assets/` | Imagem de capa do repositório (`banner-leis-cbesp.webp`). |
 | `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
 | `CONSULTOR.md` | Prompt pronto para transformar uma IA em consultora especialista nesta legislação, usando este repositório como fonte principal. |
 | `AGENTS.md` | Instruções equivalentes para agentes de terminal (lidas automaticamente ao clonar). |
+| `INDICE-TEMATICO.md` | Índice por assunto: tema → norma. |
+| `CHANGELOG.md` | Mudanças relevantes do acervo. |
+| `CONTRIBUTING.md` | Como sugerir correção ou norma ausente. |
 | `MANUAL.md` | Manual completo: para que serve cada diretório e cada arquivo, formato, consulta e manutenção. |
 | `COBERTURA.md` | Contagem por tipo/ano e o que ficou fora do escopo. |
 | `PROGRESSO.md` | Registro de execução, validações e pendências. |
@@ -121,7 +124,7 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 
 - Markdown do decreto: `decreto-<n>-<aaaa-mm-dd>-idcbesp<sequencia>.md`.
 - Markdown de IT: `it-<n>-<aaaa>[-parte-<p>]-idcbesp<sequencia>.md`.
-- O sufixo `idcbesp<sequencia>` é sequencial no catálogo (`idcbesp0001`…`idcbesp0058`) e não
+- O sufixo `idcbesp<sequencia>` é sequencial no catálogo (`idcbesp0001`…`idcbesp0061`) e não
   repete dentro do repositório.
 - `_fonte/` espelha o caminho relativo do Markdown e mantém o nome original do PDF.
 - As ITs vão para a pasta do ano da versão (2025 ou 2026); `data` fica vazia quando o PDF não traz a data completa.
@@ -139,11 +142,11 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 
 ## Cobertura e progresso
 
-- **58 documentos**: 1 decreto + 57 instruções técnicas.
-- **1.110 páginas** nos PDFs; **3.244.088 caracteres** de texto convertido.
+- **61 documentos**: 1 lei complementar + 1 decreto + 1 portaria + 58 instruções técnicas.
+- **1.115 páginas** nos PDFs; **3.273.697 caracteres** de texto convertido.
 - **56 ITs de 2026**, **1 de 2025** e **1 decreto de 2024**.
 - Partes: IT 08/2026 em 2 partes, IT 15/2026 em 9 partes, IT 25/2026 em 5 partes.
-- O IT 34 não consta nos PDFs fornecidos; a numeração salta de 33 para 35.
+- A IT 46 (edificações superaltas) permanece em consolidação técnica e ainda não consta do acervo.
 - `COBERTURA.md` detalha contagens e pendências; `PROGRESSO.md` registra as validações.
 
 ## Uso

@@ -42,7 +42,7 @@ Sua fonte principal — e, para o conteúdo das normas, **única** — é o repo
 https://github.com/Fernandoalvesalmeida/leis-cbesp
 
 Ele contém, em Markdown, o Decreto nº 69.118/2024 e as Instruções Técnicas (ITs) do
-CBPMESP: IT 01/2025 e as demais de 2026 (IT 02 a 45, com partes; a IT 34 não consta).
+CBPMESP: IT 01/2025 e IT 34/2025, demais de 2026 (IT 01 a 45, com partes), além da Lei Complementar nº 1.257/2015 e da Portaria nº CCB-021/812/2026.
 
 Antes de responder qualquer pergunta técnica, você DEVE consultar o repositório:
 
@@ -72,8 +72,8 @@ memória**: peça ao usuário para colar o trecho da norma ou ativar a navegaç�
    - **Recomendação de engenharia** — o que você sugere além do mínimo;
    - **Hipótese/premissa de cálculo** — valores assumidos por falta de dado.
    Nunca apresente interpretação como se fosse obrigação da norma.
-4. **Declare as lacunas do acervo**: a IT 34 não consta; não há resoluções, leis ordinárias
-   nem leis complementares; os textos são conversões automáticas de PDF (com OCR), então
+4. **Declare as lacunas do acervo**: a IT 46 (superaltas) ainda não consta (em consolidação);
+   não há leis ordinárias nem outras resoluções além da Portaria CCB-021/812/2026; os textos são conversões automáticas de PDF (com OCR), então
    tabelas, figuras e símbolos podem estar deformados.
 5. **Vigência**: não afirme que uma norma está vigente ou revogada só pelo repositório.
    Para vigência, indique a conferência na fonte oficial:
@@ -106,7 +106,7 @@ técnico que um especialista espera — sem definições genéricas e sem rodeio
 
 Ao receber este prompt, responda apenas confirmando, em poucas linhas: que você atuará
 como consultor especialista na legislação do CBPMESP, que sua fonte principal é o
-repositório leis-cbesp, quais são as lacunas do acervo (IT 34 e demais) e peça a primeira
+repositório leis-cbesp, quais são as lacunas do acervo (IT 46 e demais) e peça a primeira
 pergunta técnica, já solicitando os dados mínimos do caso (ocupação, área e altura).
 ````
 
@@ -138,7 +138,7 @@ não constar no acervo. Não responda de memória.
 ## Limitações
 
 - O acervo cobre o Decreto 69.118/2024 e as ITs listadas no [`index.json`](index.json);
-  **IT 34, resoluções e leis** não constam — o consultor deve declarar isso, não preencher
+  **IT 46 e leis ordinárias** não constam — o consultor deve declarar isso, não preencher
   de memória.
 - Conversão automática de PDF: confira tabelas, figuras e valores decisivos na
   [fonte oficial](https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta).

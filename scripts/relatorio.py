@@ -74,18 +74,18 @@ def main(conferir=False):
         "",
         "| Item | Situação |",
         "| --- | --- |",
-        "| Resoluções do CBPMESP | não há PDF no acervo fornecido |",
+        "| Outras resoluções/portarias do CBPMESP | fora do acervo (só a Portaria CCB-021/812/2026 consta) |",
         "| Leis ordinárias estaduais | fora do escopo desta pasta |",
-        "| Leis complementares estaduais | fora do escopo desta pasta |",
-        "| IT 34 | não consta nos PDFs fornecidos (a numeração salta de 33 para 35) |",
+        "| Leis complementares estaduais | LC 1.257/2015 incluída; demais fora do escopo |",
+        "| IT 46 | em consolidação técnica (Portaria CCB-021/812/2026, art. 3º); publicação futura |",
         "| Outros atos infralegais do CBPMESP | não há PDF no acervo fornecido |",
         "",
         "## Notas",
         "",
-        "- `_fonte/` guarda os 58 PDFs originais (72.700.959 bytes) e é ignorado pelo Git por "
+        "- `_fonte/` guarda os arquivos-fonte originais e é ignorado pelo Git por "
         "padrão; os SHA-256 estão em `index.json`.",
         '- `versao_texto: "original"` indica transcrição do PDF fornecido, sem consolidação legal posterior.',
-        "- O IT 34 não foi incluído porque não há PDF; a numeração do acervo vai de 01 a 45 com essa lacuna.",
+        "- A numeração das ITs vai de 01 a 45 completa; a IT 46 segue em consolidação.",
         "",
     ]
     texto = "\n".join(linhas)

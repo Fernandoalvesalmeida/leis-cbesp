@@ -1,0 +1,25 @@
+# Changelog
+
+Mudanças relevantes do acervo, da mais recente para a mais antiga. O diário interno de
+manutenção fica em [`PROGRESSO.md`](PROGRESSO.md).
+
+## 2026-12-31 — v1.0
+
+- Acervo completo de ITs: incluída a **IT 34/2025** (Hidrante urbano), única que faltava
+  para fechar IT 01–45.
+- Incluída a **Portaria nº CCB-021/812/2026**, que atualiza as ITs para 2026 e mantém
+  vigentes IT 01/2025 e IT 34/2025 (IT 46 em consolidação).
+- Incluída a **Lei Complementar nº 1.257/2015** (Código Estadual de Proteção Contra
+  Incêndios e Emergências).
+- `CONSULTOR.md` (prompt de consultor especialista para chats de IA) e `AGENTS.md`
+  (instruções para agentes de terminal).
+- `INDICE-TEMATICO.md`, `CONTRIBUTING.md`, modelos de issue e validação automática
+  (GitHub Actions) a cada push.
+- Total: **61 documentos**.
+
+## 2026-12-30 — publicação inicial
+
+- Repositório público criado com 58 documentos: Decreto 69.118/2024 e 57 ITs
+  (IT 01/2025 e demais de 2026).
+- Fonte oficial registrada em todos os documentos (Consulta de Legislação do CBPMESP),
+  imagem de capa e `MANUAL.md` completo.

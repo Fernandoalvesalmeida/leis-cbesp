@@ -2,23 +2,26 @@
 
 Gerado por `scripts/relatorio.py` a partir de `index.json`. Números de documentos Markdown convertidos.
 
-Gerado em **2026-12-30**. Acervo: **58 documentos**, **1.110 páginas** de PDF e **3.244.088 caracteres** de texto convertido.
+Gerado em **2026-12-30**. Acervo: **61 documentos**, **1.115 páginas** de PDF e **3.273.697 caracteres** de texto convertido.
 
 ## Resumo
 
 | Categoria | Documentos | PDFs | Páginas |
 | --- | ---: | ---: | ---: |
-| Instrução Técnica | 57 | 57 | 1.055 |
+| Instrução Técnica | 58 | 58 | 1.060 |
 | Decreto | 1 | 1 | 55 |
-| **Total** | **58** | **58** | **1.110** |
+| Lei Complementar | 1 | 1 | 0 |
+| Portaria | 1 | 1 | 0 |
+| **Total** | **61** | **61** | **1.115** |
 
 ## Por ano
 
 | Ano | Documentos | Observação |
 | --- | ---: | --- |
+| 2015 | 1 |  |
 | 2024 | 1 | decreto |
-| 2025 | 1 |  |
-| 2026 | 56 |  |
+| 2025 | 2 |  |
+| 2026 | 57 |  |
 
 ## Instruções Técnicas
 
@@ -57,6 +60,7 @@ Gerado em **2026-12-30**. Acervo: **58 documentos**, **1.110 páginas** de PDF e
 | 31 | 1 | — | 5 |
 | 32 | 1 | — | 5 |
 | 33 | 1 | — | 5 |
+| 34 | 1 | — | 5 |
 | 35 | 1 | — | 14 |
 | 36 | 1 | — | 8 |
 | 37 | 1 | — | 12 |
@@ -73,14 +77,15 @@ Gerado em **2026-12-30**. Acervo: **58 documentos**, **1.110 páginas** de PDF e
 
 | Item | Situação |
 | --- | --- |
-| Resoluções do CBPMESP | não há PDF no acervo fornecido |
+| Outras resoluções/portarias do CBPMESP | fora do acervo (só a Portaria CCB-021/812/2026 consta) |
 | Leis ordinárias estaduais | fora do escopo desta pasta |
-| Leis complementares estaduais | fora do escopo desta pasta |
-| IT 34 | não consta nos PDFs fornecidos (a numeração salta de 33 para 35) |
+| Leis complementares estaduais | LC 1.257/2015 incluída; demais fora do escopo |
+| IT 46 | em consolidação técnica (Portaria CCB-021/812/2026, art. 3º); publicação futura |
 | Outros atos infralegais do CBPMESP | não há PDF no acervo fornecido |
 
 ## Notas
 
-- `_fonte/` guarda os 58 PDFs originais (72.700.959 bytes) e é ignorado pelo Git por padrão; os SHA-256 estão em `index.json`.
+- `_fonte/` guarda os arquivos-fonte originais e é ignorado pelo Git por padrão; os SHA-256 estão em `index.json`.
 - `versao_texto: "original"` indica transcrição do PDF fornecido, sem consolidação legal posterior.
-- O IT 34 não foi incluído porque não há PDF; a numeração do acervo vai de 01 a 45 com essa lacuna.
+- A numeração das ITs vai de 01 a 45 completa; a IT 46 segue em consolidação.
+

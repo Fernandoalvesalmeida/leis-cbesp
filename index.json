@@ -3,10 +3,10 @@
   "esfera": "SP",
   "orgao": "Corpo de Bombeiros Militar do Estado de São Paulo",
   "gerado_em": "2026-12-30",
-  "total_documentos": 58,
+  "total_documentos": 61,
   "total_pdf": 58,
-  "total_paginas": 1110,
-  "total_chars": 3244088,
+  "total_paginas": 1115,
+  "total_chars": 3273697,
   "documentos": [
     {
       "id": "idcbesp0001",
@@ -877,6 +877,51 @@
       "chars": 80544,
       "sha256_pdf": "fd4920b661bc8e8557f62a2b7379e89d8d3b6b76c67ee2ebc03c45acfd9dd52f",
       "sha256_md": "54c6b654f69ac6edb511519e4f7302e63ff0233ed323addfe90fbdc92b27f015"
+    },
+    {
+      "id": "idcbesp0059",
+      "tipo": "Instrução Técnica",
+      "numero": "34",
+      "ano": "2025",
+      "data": "2025-03-19",
+      "titulo": "Instrução Técnica IT 34/2025 — Hidrante urbano",
+      "ementa": "Hidrante urbano",
+      "md": "reguladores/cbesp/instrucoes-tecnicas/2025/it-34-2025-idcbesp0059.md",
+      "pdf": "reguladores/cbesp/instrucoes-tecnicas/2025/IT-34.pdf",
+      "paginas": 5,
+      "chars": 8636,
+      "sha256_pdf": "12adad2efdb7e3f29e6a413bcc6b573d80497349978031aed3cbd3edf253fa26",
+      "sha256_md": "573381ab02971bc1186db31b0be6b223d54aeec5e569f3658b76285b5ce7c787"
+    },
+    {
+      "id": "idcbesp0060",
+      "tipo": "Portaria",
+      "numero": "CCB-021/812/2026",
+      "ano": "2026",
+      "data": "2026-12-07",
+      "titulo": "Portaria nº CCB-021/812/2026, de 7 de dezembro de 2026",
+      "ementa": "Dispõe sobre a atualização e publicação das Instruções Técnicas do CBPMESP, e dá outras providências",
+      "md": "estaduais/SP/resolucoes/2026/portaria-ccb-021-812-2026-2026-12-07-idcbesp0060.md",
+      "pdf": "estaduais/SP/resolucoes/2026/Portaria CCB-021-812-2026.html",
+      "paginas": 0,
+      "chars": 4399,
+      "sha256_pdf": "d3ec5daa1300140da7ec491c03981aa8f96c5c4188ea6ee6af4bcf7b5eba81f9",
+      "sha256_md": "aad82579cc0c5d753797eead48e3107bc0e4fe8f21d3ea260db524d10fb70e0c"
+    },
+    {
+      "id": "idcbesp0061",
+      "tipo": "Lei Complementar",
+      "numero": "1257",
+      "ano": "2015",
+      "data": "2015-01-06",
+      "titulo": "Lei Complementar nº 1.257, de 6 de janeiro de 2015",
+      "ementa": "Institui o Código Estadual de Proteção Contra Incêndios e Emergências e dá providências correlatas",
+      "md": "estaduais/SP/leis-complementares/2015/lei-complementar-1257-2015-01-06-idcbesp0061.md",
+      "pdf": "estaduais/SP/leis-complementares/2015/Lei Complementar 1257-2015.html",
+      "paginas": 0,
+      "chars": 16574,
+      "sha256_pdf": "7ed947d6e2c87e6b4d57756c22f2100af7f8f048ed1f90cb768dc5ef5ba1f166",
+      "sha256_md": "74d389c961b811e955af8e7a705646442e6ab6e8f208524075ffc335954325b1"
     }
   ],
   "fonte": "https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta"
