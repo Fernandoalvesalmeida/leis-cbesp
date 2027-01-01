@@ -22,7 +22,7 @@ original e o SHA-256 de cada arquivo.
 | `reguladores/cbesp/instrucoes-tecnicas/<ano>/` | Instruções Técnicas do CBPMESP, com partes numeradas quando o PDF traz mais de uma. |
 | `_fonte/` | Cópia dos arquivos-fonte originais, no mesmo caminho relativo do Markdown. São 73.236.186 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
 | `index.json` | Inventário dos 61 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
-| `assets/` | Imagem de capa do repositório (`banner-leis-cbesp.webp`). |
+| `assets/` | Imagem de capa (`banner-leis-cbesp.webp`) e `figuras/<id>/`: 435 figuras extraídas dos PDFs-fonte, incorporadas ao fim de cada documento que as contém. |
 | `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
 | `CONSULTOR.md` | Prompt pronto para transformar uma IA em consultora especialista nesta legislação, usando este repositório como fonte principal. |
 | `AGENTS.md` | Instruções equivalentes para agentes de terminal (lidas automaticamente ao clonar). |
@@ -143,7 +143,7 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 ## Cobertura e progresso
 
 - **61 documentos**: 1 lei complementar + 1 decreto + 1 portaria + 58 instruções técnicas.
-- **1.115 páginas** nos PDFs; **3.273.697 caracteres** de texto convertido.
+- **1.115 páginas** nos PDFs; **3.329.895 caracteres** de texto convertido.
 - **56 ITs de 2026**, **1 de 2025** e **1 decreto de 2024**.
 - Partes: IT 08/2026 em 2 partes, IT 15/2026 em 9 partes, IT 25/2026 em 5 partes.
 - A IT 46 (edificações superaltas) permanece em consolidação técnica e ainda não consta do acervo.

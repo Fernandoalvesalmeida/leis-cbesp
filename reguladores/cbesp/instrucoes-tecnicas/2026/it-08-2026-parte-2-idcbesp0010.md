@@ -514,3 +514,11 @@ Instrução Técnica.
 2) O atendimento aos tempos mínimos de proteção estabelecidos nesta tabela não dispensa a comprovação da resistência ao fogo do
 conjunto construtivo.
 3) O desempenho dos revestimentos de proteção contra fogo deverá ser comprovado conforme os critérios estabelecidos no item 4.3.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 5 do PDF](../../../../assets/figuras/idcbesp0010/pagina-05-1.jpg)
+
+*Página 5 do PDF.*

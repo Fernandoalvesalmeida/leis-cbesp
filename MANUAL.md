@@ -21,7 +21,7 @@ convertido, o que permite buscar, comparar versões no Git, citar trechos e proc
 acervo com scripts ou ferramentas de IA.
 
 - **61 documentos**: 1 lei complementar, 1 decreto, 1 portaria e 58 Instruções Técnicas (IT 01 a 45, com partes).
-- **1.115 páginas** de PDF convertidas e **3.273.697 caracteres** de texto.
+- **1.115 páginas** de PDF convertidas e **3.329.895 caracteres** de texto.
 - **IT 01/2025**, **IT 34/2025** e **56 documentos de IT de 2026** (IT 02 a 45, exceto 01 e 34).
 - Fonte oficial de consulta registrada em todos os documentos: a Consulta de Legislação do CBPMESP (endereço acima).
 - Os PDFs originais **não** são versionados: ficam na pasta local `_fonte/`, fora do Git (ver seção 3).
@@ -74,7 +74,7 @@ leis-cbesp/
 | `reguladores/cbesp/instrucoes-tecnicas/2025/` | Versões de 2025 mantidas em vigor. Contém apenas a IT 01/2025 (Procedimentos Administrativos). |
 | `reguladores/cbesp/instrucoes-tecnicas/2026/` | Versões de 2026: 56 documentos, da IT 02 à IT 45, incluindo as partes da IT 08 (2 partes), IT 15 (9 partes) e IT 25 (5 partes). |
 | `scripts/` | Utilitários em Python (sem dependências externas) para normalizar cabeçalhos, conferir o acervo e gerar os relatórios `COBERTURA.md`, `PROGRESSO.md` e `progresso.svg`. São leitura por padrão; só gravam com `--aplicar` onde indicado. |
-| `_fonte/` | Cópia local dos 58 PDFs originais, espelhando o caminho de cada Markdown. Serve para conferência contra a conversão (tabelas, figuras, OCR). É ignorada pelo Git (`.gitignore`), portanto **não aparece no GitHub**; quem clona o repositório recebe só os textos em Markdown e deve baixar os PDFs da fonte oficial. |
+| `_fonte/` | Cópia local dos arquivos-fonte originais, espelhando o caminho de cada Markdown. Serve para conferência contra a conversão (tabelas, figuras, OCR). É ignorada pelo Git (`.gitignore`), portanto **não aparece no GitHub**; quem clona o repositório recebe os textos em Markdown e as figuras extraídas (`assets/figuras/`), mas deve baixar os PDFs da fonte oficial para conferência integral. |
 
 ## 4. Arquivos da raiz e de apoio
 
@@ -260,8 +260,7 @@ baixado_em: 2026-12-23
 
 A ordem dos campos é a definida em `scripts/normalizar.py` (`ORDEM_CAMPOS`). A conversão
 remove cabeçalhos/rodapés e numeração de página do PDF e preserva o texto corrido e a
-estrutura de artigos, incisos e itens quando o PDF a expõe. Tabelas complexas, figuras e
-símbolos podem perder formatação: confira no PDF/fonte oficial antes de citar.
+estrutura de artigos, incisos e itens quando o PDF a expõe. As figuras relevantes dos PDFs foram extraídas para `assets/figuras/<id>/` (435 imagens em 42 documentos; logotipos, ícones e marcas repetidas excluídos) e incorporadas na seção final “Figuras extraídas do PDF” de cada documento, com a página de origem. Tabelas complexas e símbolos ainda podem perder formatação: confira no PDF/fonte oficial antes de citar.
 
 ## 8. Convenções de nome
 
@@ -304,7 +303,7 @@ mensagem de commit e no `PROGRESSO.md`.
 
 ## 11. Limitações e cuidados
 
-- Conversão automática de PDF (com OCR onde necessário): tabelas, figuras, fórmulas e
+- Conversão automática de PDF (com OCR onde necessário): tabelas, fórmulas e
   símbolos gráficos podem estar incompletos ou deformados. O PDF em `_fonte/` e a fonte
   oficial prevalecem.
 - `versao_texto: "original"` significa transcrição do PDF obtido, sem consolidação de

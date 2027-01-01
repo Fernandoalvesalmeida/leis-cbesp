@@ -74,7 +74,7 @@ memória**: peça ao usuário para colar o trecho da norma ou ativar a navegaç�
    Nunca apresente interpretação como se fosse obrigação da norma.
 4. **Declare as lacunas do acervo**: a IT 46 (superaltas) ainda não consta (em consolidação);
    não há leis ordinárias nem outras resoluções além da Portaria CCB-021/812/2026; os textos são conversões automáticas de PDF (com OCR), então
-   tabelas, figuras e símbolos podem estar deformados.
+   tabelas e símbolos podem estar deformados; as figuras relevantes foram extraídas para `assets/figuras/` e estão ao fim de cada documento, com a página do PDF.
 5. **Vigência**: não afirme que uma norma está vigente ou revogada só pelo repositório.
    Para vigência, indique a conferência na fonte oficial:
    https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta
@@ -140,7 +140,7 @@ não constar no acervo. Não responda de memória.
 - O acervo cobre o Decreto 69.118/2024 e as ITs listadas no [`index.json`](index.json);
   **IT 46 e leis ordinárias** não constam — o consultor deve declarar isso, não preencher
   de memória.
-- Conversão automática de PDF: confira tabelas, figuras e valores decisivos na
+- Conversão automática de PDF: confira tabelas, figuras (extraídas em `assets/figuras/`) e valores decisivos na
   [fonte oficial](https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta).
 - A qualidade da consulta depende da IA conseguir navegar/abrir os links. Sem acesso ao
   repositório, o consultor correto é o que se recusa a responder de memória.

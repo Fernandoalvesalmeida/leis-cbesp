@@ -1126,3 +1126,15 @@ c. Um dos conjuntos de mangueiras em cada berço deve ser adequado a operações
 d. A proximidade entre os berços adjacentes pode reduzir o número de carretas requeridas;
 e. Sistemas sob as docas são opcionais. Água adicional para sistemas sob as docas (0,6 L/min x área a ser protegida);
 f. Sistemas sob as docas são opcionais. Espuma adicional para sistemas sob as docas (5,5 L/min x área a ser protegida).
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 6 do PDF](../../../../assets/figuras/idcbesp0039/pagina-06-1.jpg)
+
+*Página 6 do PDF.*
+
+![Figura da página 6 do PDF](../../../../assets/figuras/idcbesp0039/pagina-06-2.jpg)
+
+*Página 6 do PDF.*

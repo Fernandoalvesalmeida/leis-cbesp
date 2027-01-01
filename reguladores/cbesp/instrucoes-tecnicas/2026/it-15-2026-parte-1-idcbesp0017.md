@@ -334,3 +334,15 @@ Notas genéricas:
 
 1) Todos os subsolos destinados a estacionamento devem atender aos itens 18.2.1 a 18.2.4 da Parte “9” desta IT.
 2) Observar casos particulares da parte 7 desta IT, em que só há exigência do sistema para os átrios.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0017/pagina-02-1.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0017/pagina-03-1.jpg)
+
+*Página 3 do PDF.*

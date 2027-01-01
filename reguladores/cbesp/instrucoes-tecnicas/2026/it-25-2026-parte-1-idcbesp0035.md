@@ -1552,3 +1552,11 @@ Proprietário (assinatura):                                    Cargo:           
 Instalador (assinatura):                                     Cargo:                  Data:
 
 Responsável técnico (assinatura):                            Cargo:                  Data:
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0035/pagina-02-1.jpg)
+
+*Página 2 do PDF.*

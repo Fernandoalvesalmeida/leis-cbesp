@@ -3,6 +3,10 @@
 Mudanças relevantes do acervo, da mais recente para a mais antiga. O diário interno de
 manutenção fica em [`PROGRESSO.md`](PROGRESSO.md).
 
+## 2026-12-31 — figuras dos PDFs
+
+- **435 figuras** extraídas dos PDFs-fonte (42 documentos) para `assets/figuras/<id>/` e incorporadas na seção final “Figuras extraídas do PDF” de cada documento, com a página de origem. Logotipos, ícones, hachuras e marcas repetidas foram excluídos; camadas de desenho foram recompostas.
+
 ## 2026-12-31 — v1.0
 
 - Acervo completo de ITs: incluída a **IT 34/2025** (Hidrante urbano), única que faltava

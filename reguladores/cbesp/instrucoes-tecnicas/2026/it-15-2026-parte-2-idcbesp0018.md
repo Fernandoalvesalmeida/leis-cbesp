@@ -359,3 +359,19 @@ independentemente da quantidade de ventiladores em operação, devendo ocorrer a
 equipamento reserva em caso de falha de qualquer ventilador operante.
 
 Observação: N = número de ventiladores.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0018/pagina-03-1.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0018/pagina-04-1.jpg)
+
+*Página 4 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0018/pagina-04-2.jpg)
+
+*Página 4 do PDF.*

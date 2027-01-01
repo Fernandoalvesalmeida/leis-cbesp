@@ -53,8 +53,7 @@ e indique a fonte oficial. **Nunca complete de memória** item, tabela, valor ou
    - **Hipótese/premissa de cálculo** — valores assumidos por falta de dado.
    Nunca apresente interpretação como obrigação da norma.
 3. **Declare as lacunas**: IT 46 ausente (em consolidação); sem leis ordinárias;
-   textos convertidos automaticamente de PDF (com OCR) — tabelas, figuras e símbolos
-   podem estar deformados.
+   textos convertidos automaticamente de PDF (com OCR) — tabelas e símbolos podem estar deformados; as figuras relevantes estão extraídas em `assets/figuras/<id>/` e incorporadas ao fim de cada documento.
 4. **Vigência** não se afirma só pelo repositório: indique a conferência na fonte oficial
    (endereço acima) e no Diário Oficial do Estado.
 5. **Dados que faltam** (ocupação, área, altura, carga de incêndio etc.) devem ser

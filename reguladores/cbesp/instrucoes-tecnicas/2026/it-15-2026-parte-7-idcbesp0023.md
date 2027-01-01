@@ -328,3 +328,43 @@ habilitados, devem ser apresentados ao CBPMESP através de Comissão Técnica.
 16.3 No caso da utilização do Modelo em Escala ou de modelos dimensionados por softwares de modelagem para
 análise de mecânica dos fluidos, uma vasta literatura pode ser encontrada na NFPA 92, bem como no Handbook of
 Smoke Control Engineering – ASHRAE.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0023/pagina-02-1.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0023/pagina-02-2.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0023/pagina-03-1.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0023/pagina-03-2.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0023/pagina-04-1.jpg)
+
+*Página 4 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0023/pagina-04-2.jpg)
+
+*Página 4 do PDF.*
+
+![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0023/pagina-07-1.jpg)
+
+*Página 7 do PDF.*
+
+![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0023/pagina-07-2.jpg)
+
+*Página 7 do PDF.*
+
+![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0023/pagina-08-1.jpg)
+
+*Página 8 do PDF.*

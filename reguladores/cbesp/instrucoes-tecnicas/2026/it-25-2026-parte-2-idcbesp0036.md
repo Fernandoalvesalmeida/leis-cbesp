@@ -1270,3 +1270,15 @@ Notas:
 a.  volumes maiores deverão ser analisados por comissão técnica;
 b.  Excepcionalmente, admite-se a instalação em subsolo de tanque destinado ao abastecimento de grupo motogerador,
 exclusivamente para líquidos de classe II ou III, limitada a 500 L por área compartimentada, conforme o item 17.1.3.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0036/pagina-08-1.jpg)
+
+*Página 8 do PDF.*
+
+![Figura da página 9 do PDF](../../../../assets/figuras/idcbesp0036/pagina-09-1.jpg)
+
+*Página 9 do PDF.*

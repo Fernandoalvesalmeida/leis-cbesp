@@ -608,3 +608,15 @@ Ve = 161,4 m³/s (581.040 m³/h)
 i. cálculo da entrada de ar, conforme item 10.23.
 Vv: vazão do ventilador de entrada de ar
 Vv = Ve x 0,6 Vv = 161,4 x 0,6 =>  Vv = 96,84 m³/s (348.624 m³/h)
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0021/pagina-03-1.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0021/pagina-03-2.jpg)
+
+*Página 3 do PDF.*

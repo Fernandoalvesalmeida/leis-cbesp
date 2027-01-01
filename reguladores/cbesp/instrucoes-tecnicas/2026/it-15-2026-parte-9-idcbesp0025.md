@@ -249,3 +249,11 @@ STORAGE WAREHOUSES. Inglaterra: Federation Of Environmental Trade Associations, 
 
 ANEXO K
 Fluxograma para enquadramento de pavimentos em subsolo ou pavimento inferior
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 5 do PDF](../../../../assets/figuras/idcbesp0025/pagina-05-1.jpg)
+
+*Página 5 do PDF.*

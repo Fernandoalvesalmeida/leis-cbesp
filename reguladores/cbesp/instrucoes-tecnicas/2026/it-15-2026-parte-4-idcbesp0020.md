@@ -768,3 +768,11 @@ Devem ser utilizados 4 extratores com 1,7 m2 de área livre cada, em cada acanto
 ENTRADA DE AR
 - Deverá haver no mínimo 6,5 m2 de área de abertura para entrada de ar;
 - Essas aberturas devem estar localizadas abaixo da camada de fumaça, no terço inferior da altura de referência.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 11 do PDF](../../../../assets/figuras/idcbesp0020/pagina-11-1.jpg)
+
+*Página 11 do PDF.*

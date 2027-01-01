@@ -2543,3 +2543,127 @@ Vazão (L/min)                250                    700                    700
 Pressão (mca)                  35,0                       35,0                       35,0     Exigências mínimas
 Número de linhas                2                      2                      2
 Tempo (min)                 60                     60                     90
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0038/pagina-03-1.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 6 do PDF](../../../../assets/figuras/idcbesp0038/pagina-06-1.jpg)
+
+*Página 6 do PDF.*
+
+![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0038/pagina-07-1.jpg)
+
+*Página 7 do PDF.*
+
+![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0038/pagina-07-2.jpg)
+
+*Página 7 do PDF.*
+
+![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0038/pagina-08-1.jpg)
+
+*Página 8 do PDF.*
+
+![Figura da página 27 do PDF](../../../../assets/figuras/idcbesp0038/pagina-27-1.jpg)
+
+*Página 27 do PDF.*
+
+![Figura da página 28 do PDF](../../../../assets/figuras/idcbesp0038/pagina-28-1.jpg)
+
+*Página 28 do PDF.*
+
+![Figura da página 29 do PDF](../../../../assets/figuras/idcbesp0038/pagina-29-1.jpg)
+
+*Página 29 do PDF.*
+
+![Figura da página 30 do PDF](../../../../assets/figuras/idcbesp0038/pagina-30-1.jpg)
+
+*Página 30 do PDF.*
+
+![Figura da página 31 do PDF](../../../../assets/figuras/idcbesp0038/pagina-31-1.jpg)
+
+*Página 31 do PDF.*
+
+![Figura da página 32 do PDF](../../../../assets/figuras/idcbesp0038/pagina-32-1.jpg)
+
+*Página 32 do PDF.*
+
+![Figura da página 33 do PDF](../../../../assets/figuras/idcbesp0038/pagina-33-1.jpg)
+
+*Página 33 do PDF.*
+
+![Figura da página 34 do PDF](../../../../assets/figuras/idcbesp0038/pagina-34-1.jpg)
+
+*Página 34 do PDF.*
+
+![Figura da página 35 do PDF](../../../../assets/figuras/idcbesp0038/pagina-35-1.jpg)
+
+*Página 35 do PDF.*
+
+![Figura da página 36 do PDF](../../../../assets/figuras/idcbesp0038/pagina-36-1.jpg)
+
+*Página 36 do PDF.*
+
+![Figura da página 37 do PDF](../../../../assets/figuras/idcbesp0038/pagina-37-1.jpg)
+
+*Página 37 do PDF.*
+
+![Figura da página 38 do PDF](../../../../assets/figuras/idcbesp0038/pagina-38-1.jpg)
+
+*Página 38 do PDF.*
+
+![Figura da página 39 do PDF](../../../../assets/figuras/idcbesp0038/pagina-39-1.jpg)
+
+*Página 39 do PDF.*
+
+![Figura da página 40 do PDF](../../../../assets/figuras/idcbesp0038/pagina-40-1.jpg)
+
+*Página 40 do PDF.*
+
+![Figura da página 41 do PDF](../../../../assets/figuras/idcbesp0038/pagina-41-1.jpg)
+
+*Página 41 do PDF.*
+
+![Figura da página 42 do PDF](../../../../assets/figuras/idcbesp0038/pagina-42-1.jpg)
+
+*Página 42 do PDF.*
+
+![Figura da página 43 do PDF](../../../../assets/figuras/idcbesp0038/pagina-43-1.jpg)
+
+*Página 43 do PDF.*
+
+![Figura da página 44 do PDF](../../../../assets/figuras/idcbesp0038/pagina-44-1.jpg)
+
+*Página 44 do PDF.*
+
+![Figura da página 45 do PDF](../../../../assets/figuras/idcbesp0038/pagina-45-1.jpg)
+
+*Página 45 do PDF.*
+
+![Figura da página 46 do PDF](../../../../assets/figuras/idcbesp0038/pagina-46-1.jpg)
+
+*Página 46 do PDF.*
+
+![Figura da página 47 do PDF](../../../../assets/figuras/idcbesp0038/pagina-47-1.jpg)
+
+*Página 47 do PDF.*
+
+![Figura da página 48 do PDF](../../../../assets/figuras/idcbesp0038/pagina-48-1.jpg)
+
+*Página 48 do PDF.*
+
+![Figura da página 49 do PDF](../../../../assets/figuras/idcbesp0038/pagina-49-1.jpg)
+
+*Página 49 do PDF.*
+
+![Figura da página 50 do PDF](../../../../assets/figuras/idcbesp0038/pagina-50-1.jpg)
+
+*Página 50 do PDF.*
+
+![Figura da página 51 do PDF](../../../../assets/figuras/idcbesp0038/pagina-51-1.jpg)
+
+*Página 51 do PDF.*

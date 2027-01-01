@@ -952,3 +952,83 @@ ENTRADA DE AR
 - Deverá haver no mínimo 38 m2 e 66 m2 de área de abertura para entrada de ar para parte industrial e de
 depósitos, respectivamente;
 - Essas aberturas devem estar localizadas abaixo da camada de fumaça, no terço inferior da altura de referência.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0019/pagina-02-1.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0019/pagina-02-2.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0019/pagina-03-1.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0019/pagina-03-2.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0019/pagina-04-1.jpg)
+
+*Página 4 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0019/pagina-04-2.jpg)
+
+*Página 4 do PDF.*
+
+![Figura da página 5 do PDF](../../../../assets/figuras/idcbesp0019/pagina-05-1.jpg)
+
+*Página 5 do PDF.*
+
+![Figura da página 6 do PDF](../../../../assets/figuras/idcbesp0019/pagina-06-1.jpg)
+
+*Página 6 do PDF.*
+
+![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0019/pagina-07-1.jpg)
+
+*Página 7 do PDF.*
+
+![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0019/pagina-07-2.jpg)
+
+*Página 7 do PDF.*
+
+![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0019/pagina-08-1.jpg)
+
+*Página 8 do PDF.*
+
+![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0019/pagina-08-2.jpg)
+
+*Página 8 do PDF.*
+
+![Figura da página 9 do PDF](../../../../assets/figuras/idcbesp0019/pagina-09-1.jpg)
+
+*Página 9 do PDF.*
+
+![Figura da página 9 do PDF](../../../../assets/figuras/idcbesp0019/pagina-09-2.jpg)
+
+*Página 9 do PDF.*
+
+![Figura da página 10 do PDF](../../../../assets/figuras/idcbesp0019/pagina-10-1.jpg)
+
+*Página 10 do PDF.*
+
+![Figura da página 11 do PDF](../../../../assets/figuras/idcbesp0019/pagina-11-1.jpg)
+
+*Página 11 do PDF.*
+
+![Figura da página 12 do PDF](../../../../assets/figuras/idcbesp0019/pagina-12-1.jpg)
+
+*Página 12 do PDF.*
+
+![Figura da página 12 do PDF](../../../../assets/figuras/idcbesp0019/pagina-12-2.jpg)
+
+*Página 12 do PDF.*
+
+![Figura da página 22 do PDF](../../../../assets/figuras/idcbesp0019/pagina-22-1.jpg)
+
+*Página 22 do PDF.*

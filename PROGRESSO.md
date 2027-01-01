@@ -23,13 +23,12 @@ Gerado por `scripts/progresso.py` em **2026-12-30**.
 | Decretos | 1 |
 | Documentos com parte | 16 |
 | Páginas de PDF | 1.115 |
-| Caracteres convertidos | 3.273.697 |
-| Bytes de Markdown | 3.418.592 |
+| Caracteres convertidos | 3.329.895 |
+| Bytes de Markdown | 3.475.912 |
 | Bytes de PDF em `_fonte/` | 73.236.186 |
 
 ## Registro
 
-- 2026-12-31: incluídas IT 34/2025, Portaria CCB-021/812/2026 e LC 1.257/2015 (61 documentos); CONSULTOR.md, AGENTS.md, INDICE-TEMATICO.md, CONTRIBUTING.md, CHANGELOG.md, validação automática e verificação mensal de vigência.
 - 2026-12-30: construção do acervo CBESP a partir dos PDFs da pasta 2026; conversão, `_fonte`, `index.json`, relatórios e validação local.
 
 ## Próximos passos

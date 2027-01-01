@@ -159,3 +159,39 @@ Parte 5 (1.600 m²).
 12.1.7 Caso ocorra uma situação na qual áreas com controle de fumaça estejam em comunicação com outras destinadas
 a rotas de fuga protegidas, ou outras com ocupação distinta, estas devem ser isoladas ou compartimentadas conforme IT
 09.
+
+## Figuras extraídas do PDF
+
+Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0022/pagina-02-1.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0022/pagina-02-2.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 2 do PDF](../../../../assets/figuras/idcbesp0022/pagina-02-3.jpg)
+
+*Página 2 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0022/pagina-03-1.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0022/pagina-03-2.jpg)
+
+*Página 3 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0022/pagina-04-1.jpg)
+
+*Página 4 do PDF.*
+
+![Figura da página 4 do PDF](../../../../assets/figuras/idcbesp0022/pagina-04-2.jpg)
+
+*Página 4 do PDF.*
+
+![Figura da página 5 do PDF](../../../../assets/figuras/idcbesp0022/pagina-05-1.jpg)
+
+*Página 5 do PDF.*
