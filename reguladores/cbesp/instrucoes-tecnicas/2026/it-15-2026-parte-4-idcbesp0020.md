@@ -776,3 +776,9 @@ Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas rep
 ![Figura da página 11 do PDF](../../../../assets/figuras/idcbesp0020/pagina-11-1.jpg)
 
 *Página 11 do PDF.*
+
+#### Transcrição em Markdown da figura da página 11 (conferir na fonte oficial)
+
+| Acantonamento | A | B | C | D | E |
+| --- | --- | --- | --- | --- | --- |
+| Área | 1200 | 1200 | 1200 | 1200 | 1200 |

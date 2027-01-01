@@ -6,7 +6,7 @@
   "total_documentos": 61,
   "total_pdf": 58,
   "total_paginas": 1115,
-  "total_chars": 3366696,
+  "total_chars": 3399906,
   "documentos": [
     {
       "id": "idcbesp0001",
@@ -84,9 +84,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-02-2026-idcbesp0003.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-02.pdf",
       "paginas": 52,
-      "chars": 124465,
+      "chars": 125860,
       "sha256_pdf": "4ee1b109a0ee76f71645d8ccbb234119586858c581cde209053ee4fc94ae3504",
-      "sha256_md": "f3c6151368b2f3a3bd5533464b75d0ab5cea021db056db9347902211a73955d1",
+      "sha256_md": "4708d61d95250d70792e2e6861511ae051f08558f4f2e13b38964b1e900ca1d0",
       "figuras": [
         "assets/figuras/idcbesp0003/pagina-02-1.jpg",
         "assets/figuras/idcbesp0003/pagina-04-1.jpg",
@@ -537,9 +537,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-12-2026-idcbesp0014.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-12.pdf",
       "paginas": 41,
-      "chars": 104972,
+      "chars": 107051,
       "sha256_pdf": "69309fe8262911efe8166be63ca18b8942283ac8bea0f58dd999c21f6006247a",
-      "sha256_md": "0c6bca466c19fbb1bd2ec9ac42ef997bc119f0d487b36bb2346b1a7fc8cf40a4",
+      "sha256_md": "3f931e09ae37826c357a0e086a606105a2c8234e2beb43d5a28de93bebd20b2a",
       "figuras": [
         "assets/figuras/idcbesp0014/pagina-26-1.jpg",
         "assets/figuras/idcbesp0014/pagina-27-1.jpg",
@@ -681,9 +681,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-3-idcbesp0019.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_3.pdf",
       "paginas": 23,
-      "chars": 44908,
+      "chars": 59246,
       "sha256_pdf": "cd8228e829546a21fb60092ba9eda9530b8dd13ee7e0d12a4589101073eefc7c",
-      "sha256_md": "6ccb1ee4ed8ef3f4391269ec0908a08a8a1a132cf39d2c295d188f8e056c39e3",
+      "sha256_md": "683a0c9c4f61c0b7152785a9342d27138cae443685e0a03a5e2966299c104d3a",
       "figuras": [
         "assets/figuras/idcbesp0019/pagina-02-1.jpg",
         "assets/figuras/idcbesp0019/pagina-02-2.jpg",
@@ -725,9 +725,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-4-idcbesp0020.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_4.pdf",
       "paginas": 12,
-      "chars": 30330,
+      "chars": 30532,
       "sha256_pdf": "a44d14e7e99fe5a5e1351dcba18dcb9e43cfc353621b28ad1cbbbb9ae4bb83bc",
-      "sha256_md": "0d7ef8b6ff243ef74cf2e539afd41533225c2d1d26d672d106502af56dceab69",
+      "sha256_md": "193b0d8ad3543bae26a061acb9a0605e2a08047968dcc4dc4e6251cb6b80f919",
       "figuras": [
         "assets/figuras/idcbesp0020/pagina-11-1.jpg"
       ],
@@ -744,9 +744,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-5-idcbesp0021.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_5.pdf",
       "paginas": 11,
-      "chars": 21905,
+      "chars": 24763,
       "sha256_pdf": "f76bf57d02e1edceefc79b5f661efb1000d6d4f1b146b855944c3674c56c9102",
-      "sha256_md": "e189fe89ffd859d545fcf54253b197c68cb687254ad361829d51a29c9eb268ca",
+      "sha256_md": "815cde83861f1a8d5bbb35f0a4bb7a77a7390218c6f8d6fe695ea7cc1a74c722",
       "figuras": [
         "assets/figuras/idcbesp0021/pagina-03-1.jpg",
         "assets/figuras/idcbesp0021/pagina-03-2.jpg"
@@ -874,9 +874,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-16-2026-idcbesp0026.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-16.pdf",
       "paginas": 18,
-      "chars": 49634,
+      "chars": 54834,
       "sha256_pdf": "47918c31f7d8ceea9edbd88e9a825ab4b7ca62809ccb94e190504587a42167ee",
-      "sha256_md": "a025253ecd40024076de741cf9d813a18b0ba4cc20392f367edb010996556da6",
+      "sha256_md": "d5ce996367be77b11deae7e7f2283f8923dddd593e433d2719b738978a210973",
       "figuras": [
         "assets/figuras/idcbesp0026/pagina-12-1.jpg",
         "assets/figuras/idcbesp0026/pagina-17-1.jpg",
@@ -1022,9 +1022,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-22-2026-idcbesp0032.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-22.pdf",
       "paginas": 28,
-      "chars": 76871,
+      "chars": 77157,
       "sha256_pdf": "a371b70c1f6e5e1e1a138aaeb7390d67f068b1818d9665bb694ca5804a438875",
-      "sha256_md": "e2b93b1fdb9e2507c36c0461ccd1a7f1b540607b71f498c2e8235f0a966dfb8e",
+      "sha256_md": "01563ebca5d5d8ec3bc595e288de7fc5e50544f292a19b462be3b29eb665d856",
       "figuras": [
         "assets/figuras/idcbesp0032/pagina-02-1.jpg",
         "assets/figuras/idcbesp0032/pagina-03-1.jpg",
@@ -1131,9 +1131,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-24-2026-idcbesp0034.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-24.pdf",
       "paginas": 86,
-      "chars": 315579,
+      "chars": 317240,
       "sha256_pdf": "7e82b319bd56169b6b58ad2de41cd30ce59cac26160600eed802ad93bb82a3ac",
-      "sha256_md": "1eac607d14f48204a465a10f2a2179c19814ecd1f4e2dea23348925b23781e49",
+      "sha256_md": "3875e5754bbb2144cfa5e592731bb231506df5bed173ef51fbccebea6c65a719",
       "figuras": [
         "assets/figuras/idcbesp0034/pagina-06-1.jpg",
         "assets/figuras/idcbesp0034/pagina-09-1.jpg",
@@ -1451,9 +1451,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-28-2026-idcbesp0042.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-28.pdf",
       "paginas": 26,
-      "chars": 68924,
+      "chars": 71670,
       "sha256_pdf": "994a0e2d6c6e5c95297fdade910952da22924bbf19fb64b4ee96946ba963ec19",
-      "sha256_md": "efd03f4c640123be878ed42273faa77501ffcf38af095a2a40aa692ef867b60d",
+      "sha256_md": "0ec11f69d44aa63350365db7456e240348b391c7fd2594829429bd61ce9b3979",
       "figuras": [
         "assets/figuras/idcbesp0042/pagina-06-1.jpg",
         "assets/figuras/idcbesp0042/pagina-16-1.jpg",
@@ -1531,9 +1531,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-31-2026-idcbesp0045.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-31.pdf",
       "paginas": 5,
-      "chars": 9863,
+      "chars": 11276,
       "sha256_pdf": "e8089205c05138e548bd413a9f75c96a4752def53262edc9d7fe732fed2a3401",
-      "sha256_md": "4c1d8365151ce5ecec1198864725abd6c932401e0bcc8f39abaecf1d428ce1c5",
+      "sha256_md": "264e3c23681a3a08ee2658d5d6ad182de83098545ee72b0fb024db50ab44d8ce",
       "figuras": [
         "assets/figuras/idcbesp0045/pagina-05-1.jpg"
       ],
@@ -1813,9 +1813,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-45-2026-idcbesp0058.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-45.pdf",
       "paginas": 29,
-      "chars": 81891,
+      "chars": 82923,
       "sha256_pdf": "fd4920b661bc8e8557f62a2b7379e89d8d3b6b76c67ee2ebc03c45acfd9dd52f",
-      "sha256_md": "8be8ba66d1e3926393d6938a4264917e1cc5c05c2534a5975cac87a0cd5486ee",
+      "sha256_md": "8401c7b45793e06f1816ae9d6db2930285d2b48c6bdb8b76ed0bbc1a7d83be5d",
       "figuras": [
         "assets/figuras/idcbesp0058/pagina-18-1.jpg",
         "assets/figuras/idcbesp0058/pagina-24-1.jpg",
@@ -1890,5 +1890,6 @@
   ],
   "fonte": "https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta",
   "total_figuras": 435,
-  "total_figuras_dxf": 328
+  "total_figuras_dxf": 328,
+  "total_transcricoes_figuras": 25
 }

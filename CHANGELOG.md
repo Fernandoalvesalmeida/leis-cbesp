@@ -3,6 +3,18 @@
 Mudanças relevantes do acervo, da mais recente para a mais antiga. O diário interno de
 manutenção fica em [`PROGRESSO.md`](PROGRESSO.md).
 
+## 2027-01-01 — tabelas/textos das figuras em Markdown
+
+- As 30 imagens classificadas como tabela/texto foram convertidas para Markdown e
+  inseridas na seção de figuras de cada documento, após a imagem correspondente:
+  25 transcrições (tabelas, formulário, textos/cotas de desenho e o documento histórico
+  da IT 02, este parcial) e 5 imagens praticamente em branco, apenas registradas.
+  Na IT 15 parte 3, as faixas claras da Tabela 3 (Anexo C, páginas 7–11) e da Tabela 4
+  (página 12) foram transcritas por completo a partir das páginas renderizadas do
+  PDF-fonte. Conferência visual integral, célula a célula; trechos ilegíveis marcados
+  como `[ilegível na imagem]`. A imagem original permanece como referência: confira na
+  fonte oficial antes de citar valores.
+
 ## 2027-01-01 — figuras em DXF
 
 - **328 desenhos técnicos de linha** vetorizados para `assets/figuras-dxf/<id>/` (DXF ASCII,

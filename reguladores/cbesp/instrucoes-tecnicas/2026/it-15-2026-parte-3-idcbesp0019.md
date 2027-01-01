@@ -1005,42 +1005,344 @@ Imagens extraídas automaticamente do PDF-fonte. Os desenhos técnicos de linha 
 
 *Página 7 do PDF.*
 
+#### Transcrição em Markdown da figura da página 7 (conferir na fonte oficial)
+
+ANEXO C
+
+**Tabela 3:** Lista de classificação de riscos comerciais, industriais e depósitos
+
+| Descrição das atividades | Riscos relativos ao comércio (RC) | Riscos relativos à área de fabricação do produto (RF) | Riscos relativos a depósito de matéria prima, expedição ou depósito de produto acabado (estocagem) (RE) |
+| --- | --- | --- | --- |
+| **“CLASSIFICAÇÃO DE RISCOS COMERCIAIS, INDUSTRIAIS E DEPÓSITOS”** |  |  |  |
+| **PRODUTOS TÊXTEIS, TECIDOS E FIOS** |  |  |  |
+| Fibras têxteis naturais, produção de algodão, cânhamo, juta, linho, lã, seda e etc. | RC3 | RF3 | RE2 |
+| Tecidos estampados, alvejados e bordados | RC3 | RF3 | RE2 ou RE3 (1) |
+| Tecidos, algodão, cânhamo, juta, linho, ráfia, lã etc. | RC3 | RF3 | RE2 ou RE3 (1) |
+| Tecido, seda (artificial/natural), meias e roupas íntimas femininas | RC3 | RF3 | RE2 ou RE3 (1) |
+| Têxteis, artigos (roupas, vestimentas etc.) | RC3 | RF3 | RE2 ou RE3 (1) |
+| Tecidos de lã natural | RC3 | RF4 | RE2 ou RE3 (1) |
+| Fibras sintéticas | RC3 | RF3 | RE2 |
+| Tecidos sintéticos, nylon, rayon-viscose e acetato | RC3 | RF3 | RE2 ou RE3 (1) |
+| Artigos esportivos | RC3 | ------------ | RE2 |
+| Ataduras | RC3 | RF3 | RE2 ou RE3 (1) |
+| Alfaiatarias/costureiras | RC3 | ------------ | RE2 |
+| Malharia | RC3 | RF2 | RE2 |
+| **BEBIDAS** |  |  |  |
+| Bebidas alcoólicas | RC3 | RF2 | RE2 |
+| Bebidas sem álcool (Ex.: Refrigerantes) | RC3 | RF1 | RE2 |
+| Cervejaria/lúpulo | RC2 | RF1 | RE1 |
+| Malte | RC3 | RF1 | RE1 |
+| **AUTO/ AVIÕES/ BARCOS** |  |  |  |
+| Acessórios de autos | RC3 | RF2 | RE2 ou RE3 (1) |
+| Autos | RC3 | RF2 | RE2 ou RE3 (1) |
+| Aviões | RC3 | RF3 | RE2 ou RE3 (1) |
+| Barcos | RC3 | RF3 | RE2 ou RE3 (1) |
+| **MÓVEIS E MADEIRAS** |  |  |  |
+| Caixas de madeira | RC3 | RF3 | RE2 |
+| Loja de decoração | RC3 | ------ | RE2 |
+| Madeira torneada, artigos | RC3 | RF3 | RE2 |
+| Madeira envernizada, artigos | RC3 | RF3 | RE3 |
+| Madeira, aglomerada ou compensada | RC3 | RF3 | RE2 |
+| Antiguidades/objetos usados/leiloeiros/casa de penhores | RC3 | ------------ | RE3 |
+| Madeira, aparas | RC3 | RF3 | RE2 |
+| Madeira, artigos de, carpintaria | RC3 | RF3 | RE2 |
+| Madeira, artigos de | RC3 | RF3 | RE2 |
+| Madeira, artigos de, marcenaria | RC3 | RF3 | RE2 |
+| Madeira, artigos de, marchetaria | RC3 | RF3 | RE2 |
+
+Nota: transcrição completa da página do PDF-fonte (a imagem extraída é um recorte/faixa desta tabela); conferida visualmente célula a célula.
+
 ![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0019/pagina-07-2.jpg)
 
 *Página 7 do PDF.*
+
+#### Transcrição em Markdown da figura da página 7 (conferir na fonte oficial)
+
+Nota: esta imagem é outra faixa/recorte da mesma tabela da página 07; a transcrição completa da página está logo acima, após a primeira figura desta página.
 
 ![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0019/pagina-08-1.jpg)
 
 *Página 8 do PDF.*
 
+#### Transcrição em Markdown da figura da página 8 (conferir na fonte oficial)
+
+ANEXO C
+
+**Tabela 3:** Lista de classificação de riscos comerciais, industriais e depósitos (cont.)
+
+| Descrição das atividades | Riscos relativos ao comércio (RC) | Riscos relativos à área de fabricação do produto (RF) | Riscos relativos a depósito de matéria prima, expedição ou depósito de produto acabado (estocagem) (RE) |
+| --- | --- | --- | --- |
+| **“CLASSIFICAÇÃO DE RISCOS COMERCIAIS, INDUSTRIAIS E DEPÓSITOS”** |  |  |  |
+| Madeira, artigos de, polimento | RC3 | RF3 | RE2 |
+| Madeira, artigos de, secagem | RC3 | RF3 | RE2 |
+| Madeira, artigos de, impregnação | RC3 | RF3 | RE3 |
+| Madeira, artigos de, serrada | RC3 | RF3 | RE2 |
+| Madeira, artigos de, talhada | RC3 | RF3 | RE2 |
+| Madeira, resíduos de | RC3 | RF3 | RE2 |
+| Madeira, vigas e tábuas | RC3 | RF3 | RE2 |
+| Madeiras em tronco | RC3 | RF3 | RE2 |
+| Madeiras, folheados | RC3 | RF3 | RE2 |
+| Portas de madeira | RC3 | RF3 | RE2 |
+| Tonéis de madeira | RC3 | RF3 | RE2 |
+| Janelas de madeiras | RC3 | RF3 | RE2 |
+| Painéis compensados de madeira | RC3 | RF3 | RE2 |
+| Painéis de madeira aglomerada | RC3 | RF3 | RE2 |
+| Palhas de madeira | RC3 | RF3 | RE2 |
+| Tacos de madeira | RC3 | RF3 | RE2 |
+| Colheres de madeira | RC3 | RF3 | RE2 |
+| Prateleiras de madeira | RC3 | RF3 | RE2 |
+| Palets de madeira | RC3 | RF3 | RE2 |
+| Féretros de madeira | RC3 | RF3 | RE3 |
+| Guarda-móveis | RC3 | RF3 | RE3 |
+| Guarda-roupas de madeira | RC3 | RF3 | RE3 |
+| Móveis de madeira | RC3 | RF3 | RE3 |
+| Móveis de madeira envernizada | RC3 | RF3 | RE3 |
+| Móveis revestidos sem espuma sintética | RC3 | RF3 | RE3 |
+| Móveis, carpintaria | RC3 | RF3 | RE3 |
+| **BORRACHA** |  |  |  |
+| Borracha | RC3 | RF4 | RE3 |
+| Espuma de borracha e borracha esponjosa | RC3 | RF4 | RE4 |
+| **CALÇADOS** |  |  |  |
+| Calçados (sem solado de madeira ou plástico) | RC3 | RF3 | RE3 |
+| Calçados (com solado de madeira ou plástico) | RC3 | RF3 | RE4 |
+| **PLÁSTICOS/ ESPUMA** |  |  |  |
+| Artigos plásticos (ex.: sacos, lona, portas plásticas) | RC3 | RF3 | RE2 |
+| Transformação (sem espuma) | RC3 | RF3 | RE2 |
+| Espuma sintética, artigos de | RC3 | RF4 | RE4 |
+
+Nota: transcrição completa da página do PDF-fonte (a imagem extraída é um recorte/faixa desta tabela); conferida visualmente célula a célula.
+
 ![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0019/pagina-08-2.jpg)
 
 *Página 8 do PDF.*
+
+#### Transcrição em Markdown da figura da página 8 (conferir na fonte oficial)
+
+Nota: esta imagem é outra faixa/recorte da mesma tabela da página 08; a transcrição completa da página está logo acima, após a primeira figura desta página.
 
 ![Figura da página 9 do PDF](../../../../assets/figuras/idcbesp0019/pagina-09-1.jpg)
 
 *Página 9 do PDF.*
 
+#### Transcrição em Markdown da figura da página 9 (conferir na fonte oficial)
+
+ANEXO C
+
+**Tabela 3:** Lista de classificação de riscos comerciais, industriais e depósitos (cont.)
+
+| Descrição das atividades | Riscos relativos ao comércio (RC) | Riscos relativos à área de fabricação do produto (RF) | Riscos relativos a depósito de matéria prima, expedição ou depósito de produto acabado (estocagem) (RE) |
+| --- | --- | --- | --- |
+| **“CLASSIFICAÇÃO DE RISCOS COMERCIAIS, INDUSTRIAIS E DEPÓSITOS”** |  |  |  |
+| Rejeitos de espuma em rolos ou placas | RC3 | RF4 | RE4 |
+| Brinquedos | RC3 | RF3 | RE3 |
+| Colchões | RC3 | RF4 | RE4 |
+| **PAPEL/ CARTONAGEM** |  |  |  |
+| Papel/papelão/artigos de escritório/papelaria | RC3 | RF3 | RE2 ou RE3 (1)(5) |
+| Papel, aparas prensadas | RC3 | RF3 | RE2 |
+| Papelão betuminado | RC3 | RF4 | RE2 ou RE3 (1)(5) |
+| Papelão ondulado | RC3 | RF3 | RE2 ou RE3 (1)(5) |
+| Artigos de papel | RC3 | RF3 | RE2 |
+| Cartonagem | RC3 | RF3 | RE2 ou RE3 (1)(5) |
+| Jornais/Revistas | RC3 | ------- | RE2 |
+| Armarinhos | RC3 | -------- | RE2 |
+| Cartonagem betuminada | RC3 | RF4 | RE2 ou RE3 (1)(5) |
+| **TAPETES/ CORDOARIA/ CESTARIA** |  |  |  |
+| Tapetes | RC3 | RF3 | RE2 ou RE3 (1) |
+| Tapeçaria, artigos de | RC3 | RF3 | RE2 ou RE3 (1) |
+| Cabos ou cordas | RC3 | RF3 | RE2 |
+| Cordoaria | RC3 | RF3 | RE2 |
+| Barbante | RC3 | RF3 | RE2 |
+| Cestaria | RC3 | RF3 | RE2 |
+| **EMBALAGENS** |  |  |  |
+| Embalagem | RC3 | RF3 | RE3 |
+| **LOJAS COMERCIAIS** |  |  |  |
+| Lojas comercias/supermercados | RC3(4) | ------------ | RE3 |
+| Perfumaria/loja de artigos | RC3 | ------------ | RE3 |
+| Bijuterias/joalherias | RC2 | ------------ | RE1 |
+| **COURO/ MATADOURO/ URDUME** |  |  |  |
+| Matadouro | RC1 | RF2 | RE1 |
+| Curtume | RC3 | RF2 | RE2 |
+| Couro | RC2 | RF2 | RE1 |
+| Couro sintético | RC3 | RF3 | RE2 |
+| Couro, artigos de | RC2 | RF3 | RE1 |
+| Couro sintético, artigos de | RC3 | RF3 | RE2 |
+| Urdume | RC2 | RF2 | RE1 |
+| **TABACO** |  |  |  |
+| Tabaco | RC3 | RF2 | RE2 |
+
+Nota: transcrição completa da página do PDF-fonte (a imagem extraída é um recorte/faixa desta tabela); conferida visualmente célula a célula.
+
 ![Figura da página 9 do PDF](../../../../assets/figuras/idcbesp0019/pagina-09-2.jpg)
 
 *Página 9 do PDF.*
+
+#### Transcrição em Markdown da figura da página 9 (conferir na fonte oficial)
+
+Nota: esta imagem é outra faixa/recorte da mesma tabela da página 09; a transcrição completa da página está logo acima, após a primeira figura desta página.
 
 ![Figura da página 10 do PDF](../../../../assets/figuras/idcbesp0019/pagina-10-1.jpg)
 
 *Página 10 do PDF.*
 
+#### Transcrição em Markdown da figura da página 10 (conferir na fonte oficial)
+
+ANEXO C
+
+**Tabela 3:** Lista de classificação de riscos comerciais, industriais e depósitos (cont.)
+
+| Descrição das atividades | Riscos relativos ao comércio (RC) | Riscos relativos à área de fabricação do produto (RF) | Riscos relativos a depósito de matéria prima, expedição ou depósito de produto acabado (estocagem) (RE) |
+| --- | --- | --- | --- |
+| **“CLASSIFICAÇÃO DE RISCOS COMERCIAIS, INDUSTRIAIS E DEPÓSITOS”** |  |  |  |
+| Tabaco, artigos de (fumos, charutos e cigarros) | RC3 | RF2 | RE2 |
+| **METAL** |  |  |  |
+| Artigos de metal e aço | RC1 ou RC2 ou RC3(3) | RF1 | RE1(2) |
+| Aparelhos de metal e aço | RC1 | RF1 | RE1(2) |
+| Prateleira de metal/madeira | RC2 | RF2 | RE1(2) |
+| Alumínio, produção | RC1 | RF2 | RE1(2) |
+| Artigos metálicos, fund.p/injeção | RC1 ou RC2 ou RC3(3) | RF1 | RE1(2) |
+| Artigos metálicos, fundição | RC1 ou RC2 ou RC3(3) | RF1 | RE1(2) |
+| Chapas metálicas, artigos | RC1 | RF1 | RE1(2) |
+| Chapas metálicas, embalagem | RC1 | RF1 | RE1(2) |
+| Câmara frigorífica | RC3 | -------- | RE1 |
+| Ferragens | RC3 | RF1 | RE1(2) |
+| Ferramentas | RC3 | RF1 | RE1(2) |
+| Armas | RC3 | -------- | RE1 |
+| Serralharia | RC1 | RF1 | RE1(2) |
+| **CORTIÇA** |  |  |  |
+| Cortiça | RC3 | RF2 | RE2 |
+| Cortiça, artigo de (ex.: painéis) | RC3 | RF2 | RE2 |
+| Cortinas em rolo | RC3 | RF2 | RE2 |
+| **ELETRICIDADE** |  |  |  |
+| Aparelhos de rádio e som, televisão, domésticos, eletrônicos, diversões eletrônicas | RC3 | RF3 | RE2 ou RE3 (1) |
+| **MECÂNICO** |  |  |  |
+| Máquinas em geral (mecânica) | RC1 | ------- | RE1 |
+| Montagem, fundição, usinagem, ajuste e colocação de metais. | RC1 ou RC2 ou RC3(5) | RF2 | RE1(2) |
+| **ESCOVAS, VASSOURAS E PINCÉIS** |  |  |  |
+| Escovas, vassouras, espanadores e pincéis | RC3 | RF3 | RE2 |
+| **FELTRO** |  |  |  |
+| Feltro | RC3 | RF3 | RE2 ou RE3 (1) |
+
+Nota: transcrição completa da página do PDF-fonte (a imagem extraída é um recorte/faixa desta tabela); conferida visualmente célula a célula.
+
 ![Figura da página 11 do PDF](../../../../assets/figuras/idcbesp0019/pagina-11-1.jpg)
 
 *Página 11 do PDF.*
+
+#### Transcrição em Markdown da figura da página 11 (conferir na fonte oficial)
+
+ANEXO C
+
+| Descrição das atividades | Riscos relativos ao comércio (RC) | Riscos relativos à área de fabricação do produto (RF) | Riscos relativos a depósito de matéria prima, expedição ou depósito de produto acabado (estocagem) (RE) |
+| --- | --- | --- | --- |
+| **“CLASSIFICAÇÃO DE RISCOS COMERCIAIS, INDUSTRIAIS E DEPÓSITOS”** |  |  |  |
+| **ALIMENTOS** |  |  |  |
+| Padaria e confecção de pães, bolos e bolachas etc. | RC3 | RF2 | RE2 |
+| Confeitaria (chocolate e doces) | RC3 | RF2 | RE2 |
+| Congelados | RC3 | ---- | RE1 |
+| Conservas | RC2 | RF2 | RE1 |
+| Frigorífico/Laticínio | RC2 | RF1 | RE1 |
+| Azeite/Óleo comestível | RC3 | RF4 | RE3 |
+| Glicose | RC2 | RF1 | RE1 |
+| Farinhas alimentares | RC3 | RF3 | RE2 |
+| Açúcar (usinagem e refinamento) | RC3 | RF3 | RE2 |
+| Ervanarias | RC1 | RF1 | RE2 |
+| Mercearias/Quitandas | RC1 | ---- | RE2 |
+| Açougue | RC2 | ---- | RE1 |
+| Fermento, levedura | RC3 | RF1 | RE2 |
+| **CERÂMICA/ LOUÇAS/ VIDROS** |  |  |  |
+| Louças (em geral) | RC2 | RF1 | RE1(2) |
+| Cerâmica | RC2 | RF1 | RE1(2) |
+| Vidros | RC2 | RF1 | RE1(2) |
+| Cimento | RC1 | RF1 | RE2 |
+| **GRÁFICAS/ TIPOGRAFIAS** |  |  |  |
+| Tipografia | RC3 | RF3 | RE4 |
+| **PRODUTOS QUÍMICOS/ TINTAS** |  |  |  |
+| Produtos Farmacêuticos/Drogaria | RC3 | RF2 | RE3 |
+| Tintas a base de óleo | RC3 | RF4 | RE2 |
+| Tintas a base de água | RC3 | RF2 | RE1 |
+| Fósforo | RC3 | RF4 | RE3 |
+| Fumo negro | RC3 | RF4 | RE3 |
+| Resina natural | RC3 | RF4 | RE3 |
+| Sabão/ detergentes | RC3 | RF3 | RE3 |
+| Alcatrão | RC3 | RF4 | RE2 |
+| Produtos de limpeza | RC3 | RF2 | RE3 |
+| Óleos: mineral, vegetal, animal | RC3 | RF4 | RE3 |
+| Resinas naturais | RC3 | RF4 | RE2 |
+| Resinas sintéticas | RC3 | RF4 | RE3 |
+| Verniz | RC3 | RF4 | RE2 |
+
+**Tabela 3:** Lista de classificação de riscos comerciais, industriais e depósitos (cont.)
+
+*Referências:*
+
+1) Classificações válidas segundo a natureza das embalagens, sendo RE2 para embalagens de papelão e RE3 para embalagens de espuma/plástico;
+2) Classificação válida para embalagens de papelão, caso sejam embalagens de plástico para risco RE2;
+3) Classificação - RC1, quando a peça metálica não possuir embalagem; RC2, quando a peça metálica possuir embalagem de papelão; RC3, quando a peça metálica possuir embalagem de plástico.
+4) Considerado RC para as áreas comuns de shoppings e lojas menores de 300 m², sendo que para as lojas maiores que 300 m² e riscos especiais deverão ser classificados pelo risco predominante;
+5) Para armazenamento de papel e rolos de papel, considerar RE2 quando armazenado horizontalmente e RE3 quando armazenado verticalmente.
+
+Nota: transcrição completa da página do PDF-fonte (a imagem extraída é um recorte/faixa desta tabela); conferida visualmente célula a célula.
 
 ![Figura da página 12 do PDF](../../../../assets/figuras/idcbesp0019/pagina-12-1.jpg)
 
 *Página 12 do PDF.*
 
+#### Transcrição em Markdown da figura da página 12 (conferir na fonte oficial)
+
+ANEXO D
+
+**Tabela 4:** Determinação de risco para ocupações
+
+| Categorias de risco | Altura máxima de estocagem (em m) | Grupo a considerar decorrente da tabela 4 |
+| --- | --- | --- |
+| **Determinação de riscos para ocupações comerciais, industriais e depósitos.** |  |  |
+| RC1 | - | 1 |
+| RC2 | - | 2 |
+| RC3 | - | 3 |
+| RF1 e RF2 | - | 3 |
+| RF3 e RF4 | - | 4 |
+| RE1 | 4,0 | 3 |
+|  | 7,6 (*) | 4 |
+| RE2 | 3,0 | 3 |
+|  | 5,9 | 4 |
+|  | 7,5(*) | 5 |
+| RE3 | 2,1 | 3 |
+|  | 4,1 | 4 |
+|  | 5,2 | 5 |
+|  | 6,3 | 6 |
+|  | 7,7(*) | 7 |
+| RE4 | 1,2 | 3 |
+|  | 2,3 | 4 |
+|  | 3,0 | 5 |
+|  | 3,6 | 6 |
+|  | 4,4(*) | 7 |
+
+(*) A porcentagem de abertura para alturas superiores a estas deve ser obtida através de processo de progressão.
+
+Obs: RC = risco para áreas comerciais
+
+RF = risco para áreas industriais
+
+RE = risco para área de estocagem e depósitos
+
+Nota: transcrição completa da página do PDF-fonte (a imagem extraída é um recorte/faixa desta tabela); conferida visualmente célula a célula.
+
 ![Figura da página 12 do PDF](../../../../assets/figuras/idcbesp0019/pagina-12-2.jpg)
 
 *Página 12 do PDF.*
 
+#### Transcrição em Markdown da figura da página 12 (conferir na fonte oficial)
+
+Nota: esta imagem é outra faixa/recorte da mesma tabela da página 12; a transcrição completa da página está logo acima, após a primeira figura desta página.
+
 ![Figura da página 22 do PDF](../../../../assets/figuras/idcbesp0019/pagina-22-1.jpg)
 
 *Página 22 do PDF.*
+
+#### Transcrição em Markdown da figura da página 22 (conferir na fonte oficial)
+
+| Acantonamento | A | B | C | D | E | F | G | H |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Área** | 1550 | 1550 | 1550 | 1550 | 1550 | 1550 | 1550 | 1550 |
+| **Acantonamento** | **I** | **J** | **K** | **L** | **M** | **N** | **O** | **P** |
+| **Área** | 1550 | 1550 | 1550 | 1550 | 1550 | 1550 | 1550 | 1550 |

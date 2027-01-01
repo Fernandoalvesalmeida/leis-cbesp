@@ -617,6 +617,73 @@ Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas rep
 
 *Página 3 do PDF.*
 
+#### Transcrição em Markdown da figura da página 3 (conferir na fonte oficial)
+
+Nota: duas tabelas lado a lado na mesma imagem, transcritas em sequência (esquerda, depois direita).
+
+| Ocupações | Taxa de liberação de calor (kW/m²) |
+| --- | --- |
+| Residencial | 228 |
+| Serviços de hospedagem | 500 |
+| Comercial | 500 |
+| Serviços profissionais | 228 |
+| Educacional | 350 |
+| Local de reunião pública | 500 |
+| Serviços automotivos | 500 |
+| Serviços de saúde e institucionais | 500 |
+| **Indústrias** | **Taxa de liberação de calor (kW/m²)** |
+| I-1 | 60 |
+| I-2 | 280 |
+| I-3 | 500 |
+| **Depósitos** | **Taxa de liberação de calor (kW/m²)** |
+| Engradado de madeira | 2500 |
+| Paletes de madeira, empilhados | 2150 |
+| Móveis embalados | 500 |
+| Madeira serrada empilhada | 500 |
+| Madeira compensada empilhada | 500 |
+| Produtos celulósicos em geral | 160 |
+| Malas do correio | 235 |
+| Papelão empilhado | 290 |
+| Rolos de papelão | 120 |
+| Caixas de papelão | 150 |
+| Caixas de papelão com divisórias empilhadas | 325 |
+| Caixas de papelão, produtos elétricos | 145 |
+| Produtos empacotados | 315 |
+| Componentes de fibra de vidro em caixas de papelão | 190 |
+| Compartimentos em fibra de vidro em caixas de papelão, empilhados | 275 |
+| Garrafas plásticas em caixas de papelão, empilhadas | 940 |
+
+| Ocupações | Taxa de liberação de calor (kW/m²) |
+| --- | --- |
+| Garrafas em PVC empacotadas em caixas de papelão com divisórias | 655 |
+| Garrafas de polietileno empacotadas em caixas de papelão | 1195 |
+| Escaninhos de polietileno, cheios, empilhados | 1000 |
+| Sacos de lixo de polietileno em caixas empilhados | 380 |
+| Filmes de plástico em rolo | 980 |
+| Filmes de polipropileno em rolo | 1280 |
+| Tubos de polipropileno empacotados em caixas de papelão com divisórias empilhadas | 850 |
+| Isolamento de poliuretano empacotado e empilhado | 265 |
+| Painéis isolados de poliuretano rígido, espuma em caixas de papelão com divisórias, empilhadas | 370 |
+| Painel isolado em poliestireno espuma rígido, empilhado | 675 |
+| Garrafas de poliestireno em caixas de papelão | 2695 |
+| Garrafas de poliestireno empacotadas em caixas de papelão com divisórias, empilhadas | 2720 |
+| Tubos de poliestireno em caixas de papelão | 805 |
+| Tubos de poliestireno colocados em caixas de papelão, empilhadas | 1105 |
+| Partes de brinquedo de poliestireno empilhadas | 305 |
+| Partes de brinquedo de poliestireno | 390 |
+| Livros, móveis | 720 |
+| Álcool | 740 |
+| Gasolina | 1590 |
+| Óleo combustível | 1470 |
+
 ![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0021/pagina-03-2.jpg)
 
 *Página 3 do PDF.*
+
+#### Transcrição em Markdown da figura da página 3 (conferir na fonte oficial)
+
+| Categorias de risco | Tamanho do incêndio (m) | Perímetro (m) | Área (m²) |
+| --- | --- | --- | --- |
+| Baixo (Até 300 MJ/m²) | 3,0 x 3,0 | 12 | 9 |
+| Médio (acima de 300 até 1.200 MJ/m²) | 4,0 x 4,0 | 16 | 16 |
+| Alto (acima de 1.200 MJ/m²) | 6,0 x 6,0 | 24 | 36 |
