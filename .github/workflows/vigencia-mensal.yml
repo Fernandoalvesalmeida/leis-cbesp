@@ -1,0 +1,22 @@
+name: Verificação mensal de vigência
+
+on:
+  schedule:
+    - cron: "0 12 1 * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  lembrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Abrir issue de conferência de vigência
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Conferência mensal de vigência das ITs ($(date +%Y-%m))" \
+            --body "Conferir na Consulta de Legislação do CBPMESP (https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta) e no Diário Oficial se alguma Instrução Técnica ganhou versão nova, foi revogada ou se a IT 46 foi publicada. Se houver mudança, incluir/atualizar o documento seguindo a seção 10 do MANUAL.md e registrar no CHANGELOG.md. Se nada mudou, fechar esta issue com um comentário."
