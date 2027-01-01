@@ -23,7 +23,7 @@ original e o SHA-256 de cada arquivo.
 | `_fonte/` | Cópia dos arquivos-fonte originais, no mesmo caminho relativo do Markdown. São 73.236.186 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
 | `index.json` | Inventário dos 61 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
 | `assets/` | Imagem de capa (`banner-leis-cbesp.webp`) e `figuras/<id>/`: 435 figuras extraídas dos PDFs-fonte, incorporadas ao fim de cada documento que as contém; `figuras-dxf/<id>/`: 328 versões vetoriais em DXF dos desenhos técnicos de linha (fotos, gráficos e tabelas excluídos; escala arbitrária, largura da imagem = 100 unidades); as 30 figuras de tabela/texto têm transcrição em Markdown após a imagem (25 transcrições conferidas visualmente; 5 imagens em branco). |
-| `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
+| `scripts/` | Download sem Git (`baixar.py`/`.bat`/`.sh`), normalização de cabeçalhos, relatórios, validação e vetorização das figuras. |
 | `CONSULTOR.md` | Prompt pronto para transformar uma IA em consultora especialista nesta legislação, usando este repositório como fonte principal. |
 | `AGENTS.md` | Instruções equivalentes para agentes de terminal (lidas automaticamente ao clonar). |
 | `INDICE-TEMATICO.md` | Índice por assunto: tema → norma. |
@@ -55,34 +55,37 @@ leis-cbesp/
 ├── .gitattributes
 ├── estaduais/
 │   └── SP/
-│       └── decretos/
-│           └── 2024/
-│               └── decreto-69118-2024-12-09-idcbesp0001.md
+│       ├── leis-complementares/2015/   # LC 1.257/2015 (Código Estadual)
+│       ├── decretos/2024/              # Decreto 69.118/2024
+│       └── resolucoes/2026/            # Portaria CCB-021/812/2026
 ├── reguladores/
 │   └── cbesp/
 │       └── instrucoes-tecnicas/
-│           ├── 2025/
-│           │   └── it-01-2025-03-20-idcbesp0002.md
-│           └── 2026/
-│               ├── it-02 ... it-13
-│               ├── it-15 partes 1-9
-│               ├── it-16 ... it-32
-│               ├── it-37 ... it-44
-│               └── ... (IT 08 parte 2, IT 14, IT 23, IT 24, IT 25 partes 1-5, IT 33, IT 35, IT 36, IT 45)
+│           ├── 2025/                   # IT 01/2025 e IT 34/2025
+│           └── 2026/                   # IT 02 a 45/2026 (56 documentos, com partes)
+├── assets/
+│   ├── banner-leis-cbesp.webp          # imagem de capa
+│   ├── figuras/                        # 435 figuras extraídas dos PDFs
+│   │   └── idcbespNNNN/pagina-NN-K.jpg # uma pasta por documento
+│   └── figuras-dxf/                    # 328 desenhos técnicos vetorizados
+│       ├── classificacao.json          # classe de cada figura (desenho/foto/gráfico/tabela)
+│       └── idcbespNNNN/pagina-NN-K.dxf
 ├── _fonte/                         # PDFs originais (ignorado pelo Git por padrão)
-│   ├── estaduais/SP/decretos/2024/...
+│   ├── estaduais/SP/...
 │   └── reguladores/cbesp/instrucoes-tecnicas/...
 └── scripts/
+    ├── baixar.py / baixar.bat / baixar.sh   # download sem Git
     ├── comum.py
     ├── normalizar.py
     ├── plano.py
     ├── progresso.py
-    └── relatorio.py
+    ├── relatorio.py
+    ├── validar.py
+    └── vetorizar_figuras.py
 ```
 
-As pastas `estaduais/SP/resolucoes/2026/`, `leis-ordinarias/` e `leis-complementares/` estão
-reservadas para a próxima rodada, quando houver PDFs; nesta entrega só existem os documentos
-cujo PDF foi fornecido.
+A pasta `estaduais/SP/leis-ordinarias/` está reservada para leis ordinárias futuras;
+a IT 46 permanece em consolidação técnica e ainda não consta do acervo.
 
 ## Formato dos arquivos
 
