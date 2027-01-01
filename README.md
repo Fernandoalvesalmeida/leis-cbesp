@@ -149,6 +149,21 @@ canônico de tipos está em `CANONICO` em `scripts/comum.py`.
 - A IT 46 (edificações superaltas) permanece em consolidação técnica e ainda não consta do acervo.
 - `COBERTURA.md` detalha contagens e pendências; `PROGRESSO.md` registra as validações.
 
+## Baixar o material
+
+Sem Git, use os scripts em `scripts/`:
+
+```bash
+python scripts/baixar.py            # repositório completo (main), baixa e extrai
+python scripts/baixar.py --release  # ZIP da release v1.0, com os PDFs-fonte
+python scripts/baixar.py --figuras  # ZIP só das figuras
+```
+
+No Windows, `scripts\baixar.bat` (aceita `release` ou `figuras`); no Linux/macOS,
+`scripts/baixar.sh`. Alternativas do próprio GitHub: botão **Code → Download ZIP**,
+`git clone https://github.com/Fernandoalvesalmeida/leis-cbesp.git` ou os ZIPs da
+[release v1.0](https://github.com/Fernandoalvesalmeida/leis-cbesp/releases/tag/v1.0).
+
 ## Uso
 
 ```bash

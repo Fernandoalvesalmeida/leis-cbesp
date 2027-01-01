@@ -90,6 +90,8 @@ leis-cbesp/
 | `.github/workflows/vigencia-mensal.yml` | Todo dia 1º, abre issue para conferir vigência das ITs na fonte oficial. |
 | `.github/ISSUE_TEMPLATE/` | Modelos de issue: erro de conversão e norma ausente. |
 | `scripts/validar.py` | Valida hashes, contagens, títulos e links internos; usado pela validação automática. |
+| `scripts/baixar.py` | Baixa e extrai o material sem Git (Python 3.8+, só biblioteca padrão): repositório completo por padrão, `--release` para o ZIP da v1.0 com PDFs-fonte, `--figuras` só as figuras, `--destino` e `--sem-extrair` opcionais. |
+| `scripts/baixar.bat` / `scripts/baixar.sh` | Equivalentes para Windows (PowerShell) e Linux/macOS (curl/wget + unzip); aceitam `release` ou `figuras` como argumento. |
 | `MANUAL.md` | Este manual. Explica cada diretório e cada arquivo, o formato dos documentos, como consultar e como manter o acervo. |
 | `COBERTURA.md` | Relatório de cobertura gerado por `scripts/relatorio.py` a partir do `index.json`: contagem por categoria e por ano, tabela de ITs com partes e páginas, e o que ficou fora do escopo (IT 46, leis ordinárias). Serve para saber, de relance, o que o acervo tem e o que falta. |
 | `PROGRESSO.md` | Registro de execução do acervo: status das etapas (inventário, conversão, QA), medições (documentos, páginas, caracteres, bytes) e o histórico de construção/correções com datas. Serve como diário de manutenção. |
