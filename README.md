@@ -22,7 +22,7 @@ original e o SHA-256 de cada arquivo.
 | `reguladores/cbesp/instrucoes-tecnicas/<ano>/` | Instruções Técnicas do CBPMESP, com partes numeradas quando o PDF traz mais de uma. |
 | `_fonte/` | Cópia dos arquivos-fonte originais, no mesmo caminho relativo do Markdown. São 73.236.186 bytes. A pasta é ignorada pelo Git por padrão (ver `.gitignore`); o ZIP de entrega inclui os PDFs para conferência local. |
 | `index.json` | Inventário dos 61 documentos: id, tipo, número, ano, título, ementa, caminhos `.md`/PDF, páginas, caracteres e SHA-256 de cada arquivo. |
-| `assets/` | Imagem de capa (`banner-leis-cbesp.webp`) e `figuras/<id>/`: 435 figuras extraídas dos PDFs-fonte, incorporadas ao fim de cada documento que as contém. |
+| `assets/` | Imagem de capa (`banner-leis-cbesp.webp`) e `figuras/<id>/`: 435 figuras extraídas dos PDFs-fonte, incorporadas ao fim de cada documento que as contém; `figuras-dxf/<id>/`: 328 versões vetoriais em DXF dos desenhos técnicos de linha (fotos, gráficos e tabelas excluídos; escala arbitrária, largura da imagem = 100 unidades). |
 | `scripts/` | Utilitários para normalizar cabeçalhos, medir o acervo e gerar os relatórios. |
 | `CONSULTOR.md` | Prompt pronto para transformar uma IA em consultora especialista nesta legislação, usando este repositório como fonte principal. |
 | `AGENTS.md` | Instruções equivalentes para agentes de terminal (lidas automaticamente ao clonar). |

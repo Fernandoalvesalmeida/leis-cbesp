@@ -2546,124 +2546,184 @@ Tempo (min)                 60                     60                     90
 
 ## Figuras extraídas do PDF
 
-Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+Imagens extraídas automaticamente do PDF-fonte. Os desenhos técnicos de linha têm também versão vetorial em DXF (vetorização automática, escala arbitrária: largura da imagem = 100 unidades, sem escala real; textos e cotas viram contornos). Fotos, gráficos e tabelas não foram vetorizados (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
 
 ![Figura da página 3 do PDF](../../../../assets/figuras/idcbesp0038/pagina-03-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-03-1.dxf)
 
 *Página 3 do PDF.*
 
 ![Figura da página 6 do PDF](../../../../assets/figuras/idcbesp0038/pagina-06-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-06-1.dxf)
+
 *Página 6 do PDF.*
 
 ![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0038/pagina-07-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-07-1.dxf)
 
 *Página 7 do PDF.*
 
 ![Figura da página 7 do PDF](../../../../assets/figuras/idcbesp0038/pagina-07-2.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-07-2.dxf)
+
 *Página 7 do PDF.*
 
 ![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0038/pagina-08-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-08-1.dxf)
 
 *Página 8 do PDF.*
 
 ![Figura da página 27 do PDF](../../../../assets/figuras/idcbesp0038/pagina-27-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-27-1.dxf)
+
 *Página 27 do PDF.*
 
 ![Figura da página 28 do PDF](../../../../assets/figuras/idcbesp0038/pagina-28-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-28-1.dxf)
 
 *Página 28 do PDF.*
 
 ![Figura da página 29 do PDF](../../../../assets/figuras/idcbesp0038/pagina-29-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-29-1.dxf)
+
 *Página 29 do PDF.*
 
 ![Figura da página 30 do PDF](../../../../assets/figuras/idcbesp0038/pagina-30-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-30-1.dxf)
 
 *Página 30 do PDF.*
 
 ![Figura da página 31 do PDF](../../../../assets/figuras/idcbesp0038/pagina-31-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-31-1.dxf)
+
 *Página 31 do PDF.*
 
 ![Figura da página 32 do PDF](../../../../assets/figuras/idcbesp0038/pagina-32-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-32-1.dxf)
 
 *Página 32 do PDF.*
 
 ![Figura da página 33 do PDF](../../../../assets/figuras/idcbesp0038/pagina-33-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-33-1.dxf)
+
 *Página 33 do PDF.*
 
 ![Figura da página 34 do PDF](../../../../assets/figuras/idcbesp0038/pagina-34-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-34-1.dxf)
 
 *Página 34 do PDF.*
 
 ![Figura da página 35 do PDF](../../../../assets/figuras/idcbesp0038/pagina-35-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-35-1.dxf)
+
 *Página 35 do PDF.*
 
 ![Figura da página 36 do PDF](../../../../assets/figuras/idcbesp0038/pagina-36-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-36-1.dxf)
 
 *Página 36 do PDF.*
 
 ![Figura da página 37 do PDF](../../../../assets/figuras/idcbesp0038/pagina-37-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-37-1.dxf)
+
 *Página 37 do PDF.*
 
 ![Figura da página 38 do PDF](../../../../assets/figuras/idcbesp0038/pagina-38-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-38-1.dxf)
 
 *Página 38 do PDF.*
 
 ![Figura da página 39 do PDF](../../../../assets/figuras/idcbesp0038/pagina-39-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-39-1.dxf)
+
 *Página 39 do PDF.*
 
 ![Figura da página 40 do PDF](../../../../assets/figuras/idcbesp0038/pagina-40-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-40-1.dxf)
 
 *Página 40 do PDF.*
 
 ![Figura da página 41 do PDF](../../../../assets/figuras/idcbesp0038/pagina-41-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-41-1.dxf)
+
 *Página 41 do PDF.*
 
 ![Figura da página 42 do PDF](../../../../assets/figuras/idcbesp0038/pagina-42-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-42-1.dxf)
 
 *Página 42 do PDF.*
 
 ![Figura da página 43 do PDF](../../../../assets/figuras/idcbesp0038/pagina-43-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-43-1.dxf)
+
 *Página 43 do PDF.*
 
 ![Figura da página 44 do PDF](../../../../assets/figuras/idcbesp0038/pagina-44-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-44-1.dxf)
 
 *Página 44 do PDF.*
 
 ![Figura da página 45 do PDF](../../../../assets/figuras/idcbesp0038/pagina-45-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-45-1.dxf)
+
 *Página 45 do PDF.*
 
 ![Figura da página 46 do PDF](../../../../assets/figuras/idcbesp0038/pagina-46-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-46-1.dxf)
 
 *Página 46 do PDF.*
 
 ![Figura da página 47 do PDF](../../../../assets/figuras/idcbesp0038/pagina-47-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-47-1.dxf)
+
 *Página 47 do PDF.*
 
 ![Figura da página 48 do PDF](../../../../assets/figuras/idcbesp0038/pagina-48-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-48-1.dxf)
 
 *Página 48 do PDF.*
 
 ![Figura da página 49 do PDF](../../../../assets/figuras/idcbesp0038/pagina-49-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-49-1.dxf)
+
 *Página 49 do PDF.*
 
 ![Figura da página 50 do PDF](../../../../assets/figuras/idcbesp0038/pagina-50-1.jpg)
 
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-50-1.dxf)
+
 *Página 50 do PDF.*
 
 ![Figura da página 51 do PDF](../../../../assets/figuras/idcbesp0038/pagina-51-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0038/pagina-51-1.dxf)
 
 *Página 51 do PDF.*

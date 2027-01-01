@@ -3,6 +3,15 @@
 Mudanças relevantes do acervo, da mais recente para a mais antiga. O diário interno de
 manutenção fica em [`PROGRESSO.md`](PROGRESSO.md).
 
+## 2027-01-01 — figuras em DXF
+
+- **328 desenhos técnicos de linha** vetorizados para `assets/figuras-dxf/<id>/` (DXF ASCII,
+  camadas por cor: FIGURA-PRETO, FIGURA-VERMELHO etc.), com link ao lado de cada figura no
+  documento. Classificação das 435 figuras: 328 desenhos, 61 fotos, 30 tabelas/texto e
+  16 gráficos — só os desenhos foram vetorizados (`assets/figuras-dxf/classificacao.json`,
+  gerado por `scripts/vetorizar_figuras.py`). Escala arbitrária (largura da imagem =
+  100 unidades, sem escala real); textos e cotas viram contornos.
+
 ## 2026-12-31 — figuras dos PDFs
 
 - **435 figuras** extraídas dos PDFs-fonte (42 documentos) para `assets/figuras/<id>/` e incorporadas na seção final “Figuras extraídas do PDF” de cada documento, com a página de origem. Logotipos, ícones, hachuras e marcas repetidas foram excluídos; camadas de desenho foram recompostas.

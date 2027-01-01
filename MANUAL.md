@@ -260,7 +260,7 @@ baixado_em: 2026-12-23
 
 A ordem dos campos é a definida em `scripts/normalizar.py` (`ORDEM_CAMPOS`). A conversão
 remove cabeçalhos/rodapés e numeração de página do PDF e preserva o texto corrido e a
-estrutura de artigos, incisos e itens quando o PDF a expõe. As figuras relevantes dos PDFs foram extraídas para `assets/figuras/<id>/` (435 imagens em 42 documentos; logotipos, ícones e marcas repetidas excluídos) e incorporadas na seção final “Figuras extraídas do PDF” de cada documento, com a página de origem. Tabelas complexas e símbolos ainda podem perder formatação: confira no PDF/fonte oficial antes de citar.
+estrutura de artigos, incisos e itens quando o PDF a expõe. As figuras relevantes dos PDFs foram extraídas para `assets/figuras/<id>/` (435 imagens em 42 documentos; logotipos, ícones e marcas repetidas excluídos) e incorporadas na seção final “Figuras extraídas do PDF” de cada documento, com a página de origem. Os desenhos técnicos de linha (328 das 435 figuras; fotos, gráficos e tabelas/texto excluídos pela classificação em `assets/figuras-dxf/classificacao.json`) têm versão vetorial em `assets/figuras-dxf/<id>/`, gerada por `scripts/vetorizar_figuras.py`: DXF ASCII com camadas por cor, escala arbitrária (largura da imagem = 100 unidades, sem escala real) e textos/cotas como contornos. Tabelas complexas e símbolos ainda podem perder formatação: confira no PDF/fonte oficial antes de citar.
 
 ## 8. Convenções de nome
 

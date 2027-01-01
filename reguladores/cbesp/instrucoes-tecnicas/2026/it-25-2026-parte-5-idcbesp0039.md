@@ -1129,12 +1129,16 @@ f. Sistemas sob as docas são opcionais. Espuma adicional para sistemas sob as d
 
 ## Figuras extraídas do PDF
 
-Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+Imagens extraídas automaticamente do PDF-fonte. Os desenhos técnicos de linha têm também versão vetorial em DXF (vetorização automática, escala arbitrária: largura da imagem = 100 unidades, sem escala real; textos e cotas viram contornos). Fotos, gráficos e tabelas não foram vetorizados (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
 
 ![Figura da página 6 do PDF](../../../../assets/figuras/idcbesp0039/pagina-06-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0039/pagina-06-1.dxf)
 
 *Página 6 do PDF.*
 
 ![Figura da página 6 do PDF](../../../../assets/figuras/idcbesp0039/pagina-06-2.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0039/pagina-06-2.dxf)
 
 *Página 6 do PDF.*

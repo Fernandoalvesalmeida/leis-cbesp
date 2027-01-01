@@ -1273,12 +1273,16 @@ exclusivamente para líquidos de classe II ou III, limitada a 500 L por área co
 
 ## Figuras extraídas do PDF
 
-Imagens extraídas automaticamente do PDF-fonte (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
+Imagens extraídas automaticamente do PDF-fonte. Os desenhos técnicos de linha têm também versão vetorial em DXF (vetorização automática, escala arbitrária: largura da imagem = 100 unidades, sem escala real; textos e cotas viram contornos). Fotos, gráficos e tabelas não foram vetorizados (logotipos, ícones e marcas repetidas foram excluídos). A página indicada é a do PDF original; confira sempre a figura no contexto da fonte oficial.
 
 ![Figura da página 8 do PDF](../../../../assets/figuras/idcbesp0036/pagina-08-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0036/pagina-08-1.dxf)
 
 *Página 8 do PDF.*
 
 ![Figura da página 9 do PDF](../../../../assets/figuras/idcbesp0036/pagina-09-1.jpg)
+
+[Versão vetorial (DXF)](../../../../assets/figuras-dxf/idcbesp0036/pagina-09-1.dxf)
 
 *Página 9 do PDF.*

@@ -6,7 +6,7 @@
   "total_documentos": 61,
   "total_pdf": 58,
   "total_paginas": 1115,
-  "total_chars": 3329895,
+  "total_chars": 3366696,
   "documentos": [
     {
       "id": "idcbesp0001",
@@ -22,7 +22,8 @@
       "chars": 171741,
       "sha256_pdf": "744c8e5797d856a1c083dfc9e2cbbe39bf5e9101aafe77c782041e39c2c2cec0",
       "sha256_md": "dede00f318c409fcb5f37f0f92418afb1c1fdb3df941a048f57a028d605b4d3a",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0002",
@@ -35,9 +36,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2025/it-01-2025-03-20-idcbesp0002.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2025/IT-01-25 - Procedimentos Administrativos.pdf",
       "paginas": 44,
-      "chars": 123207,
+      "chars": 124639,
       "sha256_pdf": "e496df2779c6e6d6186e8d3266c0b4009cf436a2a46f5f55ff629b7dd1b4fec4",
-      "sha256_md": "f600540a78ab7043e73a52ab785f0f517fd5836508f9748f4a4d305ecfbdd21b",
+      "sha256_md": "572c63db9072e4782dd6c55e6760ed7fd4bbc36a6f663edcceebbfb0bae27d25",
       "figuras": [
         "assets/figuras/idcbesp0002/pagina-23-1.jpg",
         "assets/figuras/idcbesp0002/pagina-24-1.jpg",
@@ -54,6 +55,22 @@
         "assets/figuras/idcbesp0002/pagina-37-1.jpg",
         "assets/figuras/idcbesp0002/pagina-38-1.jpg",
         "assets/figuras/idcbesp0002/pagina-40-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0002/pagina-23-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-24-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-25-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-26-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-27-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-28-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-29-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-30-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-31-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-32-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-35-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-36-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-37-1.dxf",
+        "assets/figuras-dxf/idcbesp0002/pagina-38-1.dxf"
       ]
     },
     {
@@ -67,9 +84,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-02-2026-idcbesp0003.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-02.pdf",
       "paginas": 52,
-      "chars": 123119,
+      "chars": 124465,
       "sha256_pdf": "4ee1b109a0ee76f71645d8ccbb234119586858c581cde209053ee4fc94ae3504",
-      "sha256_md": "19b4b39dd5d4cf68e1d4ec9ec3aaf0d330b92df8937c0e1debb8a6a9b3b07fd3",
+      "sha256_md": "f3c6151368b2f3a3bd5533464b75d0ab5cea021db056db9347902211a73955d1",
       "figuras": [
         "assets/figuras/idcbesp0003/pagina-02-1.jpg",
         "assets/figuras/idcbesp0003/pagina-04-1.jpg",
@@ -136,6 +153,21 @@
         "assets/figuras/idcbesp0003/pagina-46-3.jpg",
         "assets/figuras/idcbesp0003/pagina-47-1.jpg",
         "assets/figuras/idcbesp0003/pagina-50-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0003/pagina-11-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-12-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-18-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-19-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-20-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-25-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-32-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-33-2.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-36-2.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-39-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-41-3.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-46-1.dxf",
+        "assets/figuras-dxf/idcbesp0003/pagina-46-3.dxf"
       ]
     },
     {
@@ -152,7 +184,8 @@
       "chars": 273110,
       "sha256_pdf": "dbfffb6847834810593f29881355c6dbeeaf9766bb718ede128797645df67b6d",
       "sha256_md": "04154e0d510fb30d16ba97424397576995b4135778fe0330a7ab8b9d6c14c1b5",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0005",
@@ -165,9 +198,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-04-2026-idcbesp0005.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-04.pdf",
       "paginas": 20,
-      "chars": 7135,
+      "chars": 8906,
       "sha256_pdf": "f804425d5b6c01e2d241b14676b65ddd5c3a97b1da5d09bdd0e8cfc4fc121956",
-      "sha256_md": "75435b61230409d1342755da2a5d6ec441e8532acd93a461a0ebe65d7b228430",
+      "sha256_md": "f0db104bf02cbbbe38f19adda1e1aa71fd241b40b3ed854c99fcdb35d8bc488b",
       "figuras": [
         "assets/figuras/idcbesp0005/pagina-03-1.jpg",
         "assets/figuras/idcbesp0005/pagina-04-1.jpg",
@@ -187,6 +220,26 @@
         "assets/figuras/idcbesp0005/pagina-18-1.jpg",
         "assets/figuras/idcbesp0005/pagina-19-1.jpg",
         "assets/figuras/idcbesp0005/pagina-20-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0005/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-05-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-06-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-08-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-09-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-10-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-11-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-12-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-13-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-14-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-15-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-16-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-17-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-18-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-19-1.dxf",
+        "assets/figuras-dxf/idcbesp0005/pagina-20-1.dxf"
       ]
     },
     {
@@ -200,13 +253,18 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-05-2026-idcbesp0006.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-05.pdf",
       "paginas": 3,
-      "chars": 3271,
+      "chars": 3767,
       "sha256_pdf": "06367f4886c6799f7839d48b805358593aafabd908ff996c8c3b26843416409e",
-      "sha256_md": "c5c01edc1a0b383e8f426b570037b8308979c3e56185fdb0b11ad0054719e081",
+      "sha256_md": "f900e7d59fcfff897c5ca8c2ab67a2f2790c230865250ab60449703b4812d0eb",
       "figuras": [
         "assets/figuras/idcbesp0006/pagina-03-1.jpg",
         "assets/figuras/idcbesp0006/pagina-03-2.jpg",
         "assets/figuras/idcbesp0006/pagina-03-3.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0006/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0006/pagina-03-2.dxf",
+        "assets/figuras-dxf/idcbesp0006/pagina-03-3.dxf"
       ]
     },
     {
@@ -220,13 +278,18 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-06-2026-idcbesp0007.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-06.pdf",
       "paginas": 5,
-      "chars": 4980,
+      "chars": 5476,
       "sha256_pdf": "bee194fbac3b9765a1abc0d92fea72e46f2d169ce9d6f17dcee4c4ab0a9c815d",
-      "sha256_md": "c68b63344b580b44ff43e109079544e5f314d60f5bd0b637e4611f0824ba55d9",
+      "sha256_md": "5efc172cc0d6045d68901995a74d7fe490d3a44b2d3b7de3b3b752169b1b0399",
       "figuras": [
         "assets/figuras/idcbesp0007/pagina-04-1.jpg",
         "assets/figuras/idcbesp0007/pagina-04-2.jpg",
         "assets/figuras/idcbesp0007/pagina-05-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0007/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0007/pagina-04-2.dxf",
+        "assets/figuras-dxf/idcbesp0007/pagina-05-1.dxf"
       ]
     },
     {
@@ -240,9 +303,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-07-2026-idcbesp0008.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-07.pdf",
       "paginas": 14,
-      "chars": 32375,
+      "chars": 33891,
       "sha256_pdf": "c62c5bed3905de12c34e328faae9ab376ff1ab6c407bbffe43438e0cc841f871",
-      "sha256_md": "58445ccb8f23f41f9fe4f573105b20bb5da1fc7c6c5d17e458bf961a9cee4d22",
+      "sha256_md": "9cb61a94695de273655200bc792ea4d6ddfb32bf3a5d711a76e9a180f914210b",
       "figuras": [
         "assets/figuras/idcbesp0008/pagina-02-1.jpg",
         "assets/figuras/idcbesp0008/pagina-02-2.jpg",
@@ -259,6 +322,23 @@
         "assets/figuras/idcbesp0008/pagina-09-2.jpg",
         "assets/figuras/idcbesp0008/pagina-10-1.jpg",
         "assets/figuras/idcbesp0008/pagina-14-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0008/pagina-02-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-02-2.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-03-2.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-03-3.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-04-2.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-04-3.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-05-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-06-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-09-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-09-2.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-10-1.dxf",
+        "assets/figuras-dxf/idcbesp0008/pagina-14-1.dxf"
       ]
     },
     {
@@ -275,7 +355,8 @@
       "chars": 52863,
       "sha256_pdf": "766b52dae963093b90a19c79277e1cfab9f5f5eda38a1047e9a984f6ca8d689a",
       "sha256_md": "1a27c47a3442b1c948cb4d90071ebfa12642defa08c1cff858f2daa71dd5074c",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0010",
@@ -288,11 +369,14 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-08-2026-parte-2-idcbesp0010.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-08-Parte_2.pdf",
       "paginas": 9,
-      "chars": 28080,
+      "chars": 28406,
       "sha256_pdf": "62a23c64048826f36d7f96dcfd537a4332ba854c3880a3681fc203ba996dc11b",
-      "sha256_md": "1b9585bb86b3bd14b4e44abb1dd138d802049d9198218b19ba0ea889b0ffedad",
+      "sha256_md": "5c697777e25b744d199817bf35eaddd2daa331233000c42a122c42375669da0b",
       "figuras": [
         "assets/figuras/idcbesp0010/pagina-05-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0010/pagina-05-1.dxf"
       ]
     },
     {
@@ -306,9 +390,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-09-2026-idcbesp0011.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-09.pdf",
       "paginas": 22,
-      "chars": 58948,
+      "chars": 60209,
       "sha256_pdf": "d60d42d037fd46888f8952b83bead42509f507a6c94fcf88d9617c73baf92eeb",
-      "sha256_md": "4339571ac7ba1de39ad03069ecbd9a3ddd36515e8e867c349b22892ad70b8a68",
+      "sha256_md": "a1d12f2ac4580a810d4c7da78d2d03d666432f25970b7af98433c54aa52fd4df",
       "figuras": [
         "assets/figuras/idcbesp0011/pagina-03-1.jpg",
         "assets/figuras/idcbesp0011/pagina-03-2.jpg",
@@ -322,6 +406,20 @@
         "assets/figuras/idcbesp0011/pagina-17-1.jpg",
         "assets/figuras/idcbesp0011/pagina-18-1.jpg",
         "assets/figuras/idcbesp0011/pagina-19-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0011/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-03-2.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-04-2.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-05-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-14-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-15-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-15-2.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-16-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-17-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-18-1.dxf",
+        "assets/figuras-dxf/idcbesp0011/pagina-19-1.dxf"
       ]
     },
     {
@@ -335,13 +433,18 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-10-2026-idcbesp0012.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-10.pdf",
       "paginas": 9,
-      "chars": 25111,
+      "chars": 25607,
       "sha256_pdf": "c751bb461d22e57ae907fa45e75f54705c74381eddd0c69ff16c93cc1f890113",
-      "sha256_md": "705055613906f78d220fd3ebab1985bec418bd586ee1909db2019a7899d383a8",
+      "sha256_md": "3580ead6412f5d69814f0df6c84363b0192e7420a019a1ac4b83d726b60c34c9",
       "figuras": [
         "assets/figuras/idcbesp0012/pagina-08-1.jpg",
         "assets/figuras/idcbesp0012/pagina-09-1.jpg",
         "assets/figuras/idcbesp0012/pagina-09-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0012/pagina-08-1.dxf",
+        "assets/figuras-dxf/idcbesp0012/pagina-09-1.dxf",
+        "assets/figuras-dxf/idcbesp0012/pagina-09-2.dxf"
       ]
     },
     {
@@ -355,9 +458,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-11-2026-idcbesp0013.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-11.pdf",
       "paginas": 36,
-      "chars": 114633,
+      "chars": 117339,
       "sha256_pdf": "3ecb88484dc08ef2dbc9961c833750144d2b379bd8c79b9a29722d19729176ed",
-      "sha256_md": "60af3344b33617c1986b13c49a20a7671c0230d7ce31702255b95bd7204ae964",
+      "sha256_md": "fb30c827e356d6da3159410056a9e52b05251754f7dcae599d5130a3ecf0daea",
       "figuras": [
         "assets/figuras/idcbesp0013/pagina-03-1.jpg",
         "assets/figuras/idcbesp0013/pagina-04-1.jpg",
@@ -390,6 +493,37 @@
         "assets/figuras/idcbesp0013/pagina-26-1.jpg",
         "assets/figuras/idcbesp0013/pagina-27-1.jpg",
         "assets/figuras/idcbesp0013/pagina-28-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0013/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-08-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-08-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-09-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-10-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-10-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-11-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-11-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-11-3.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-11-4.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-12-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-12-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-12-3.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-12-4.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-13-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-14-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-14-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-15-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-16-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-17-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-17-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-18-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-18-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-19-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-22-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-24-2.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-27-1.dxf",
+        "assets/figuras-dxf/idcbesp0013/pagina-28-1.dxf"
       ]
     },
     {
@@ -403,9 +537,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-12-2026-idcbesp0014.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-12.pdf",
       "paginas": 41,
-      "chars": 103456,
+      "chars": 104972,
       "sha256_pdf": "69309fe8262911efe8166be63ca18b8942283ac8bea0f58dd999c21f6006247a",
-      "sha256_md": "17c58613dfb6e9d6daac0fcaff546943d9727d5e22095ec959e5e522116a2f6b",
+      "sha256_md": "0c6bca466c19fbb1bd2ec9ac42ef997bc119f0d487b36bb2346b1a7fc8cf40a4",
       "figuras": [
         "assets/figuras/idcbesp0014/pagina-26-1.jpg",
         "assets/figuras/idcbesp0014/pagina-27-1.jpg",
@@ -424,6 +558,23 @@
         "assets/figuras/idcbesp0014/pagina-39-1.jpg",
         "assets/figuras/idcbesp0014/pagina-40-1.jpg",
         "assets/figuras/idcbesp0014/pagina-41-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0014/pagina-26-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-27-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-28-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-29-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-30-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-31-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-32-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-33-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-34-2.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-36-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-37-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-38-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-39-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-40-1.dxf",
+        "assets/figuras-dxf/idcbesp0014/pagina-41-1.dxf"
       ]
     },
     {
@@ -437,15 +588,21 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-13-2026-idcbesp0015.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-13.pdf",
       "paginas": 27,
-      "chars": 91511,
+      "chars": 92093,
       "sha256_pdf": "0e19a7dc3d73b1ac034ff7a3d0238634ce58d7e7c48acb3f6d50ef863f83967c",
-      "sha256_md": "c9b5f2c03b7d69fe62900abd18782bd0d6289dd392a58a29a2d3010272c7f2c5",
+      "sha256_md": "dcc361c2afdb4c64d5b56e52e9039cb118810a279e9d85d7a16ec2643bde0fb8",
       "figuras": [
         "assets/figuras/idcbesp0015/pagina-04-1.jpg",
         "assets/figuras/idcbesp0015/pagina-10-1.jpg",
         "assets/figuras/idcbesp0015/pagina-21-1.jpg",
         "assets/figuras/idcbesp0015/pagina-22-1.jpg",
         "assets/figuras/idcbesp0015/pagina-23-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0015/pagina-10-1.dxf",
+        "assets/figuras-dxf/idcbesp0015/pagina-21-1.dxf",
+        "assets/figuras-dxf/idcbesp0015/pagina-22-1.dxf",
+        "assets/figuras-dxf/idcbesp0015/pagina-23-1.dxf"
       ]
     },
     {
@@ -462,7 +619,8 @@
       "chars": 149757,
       "sha256_pdf": "18cf5a3734709d000b795f04c4199cf73147b9eeeff80321cb6e596ac099a7a3",
       "sha256_md": "d3dd181c5591df63948e464a135d7820d846f91fdbe0f47ba5aace4f702ad539",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0017",
@@ -475,12 +633,16 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-1-idcbesp0017.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_1.pdf",
       "paginas": 8,
-      "chars": 25737,
+      "chars": 26148,
       "sha256_pdf": "76dc9aec4d6ef1adb008ea72f8cb8cfda34864d77fba9d04ab34b0437f0cb682",
-      "sha256_md": "519b2e529717d8a6c374ccfb631e9cdcb129e07c5ef156a2e71672ad1203c078",
+      "sha256_md": "0defa68f22de9c5d9e68d6359d75baab29364a3224a2cd53eb55e0812d827f47",
       "figuras": [
         "assets/figuras/idcbesp0017/pagina-02-1.jpg",
         "assets/figuras/idcbesp0017/pagina-03-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0017/pagina-02-1.dxf",
+        "assets/figuras-dxf/idcbesp0017/pagina-03-1.dxf"
       ]
     },
     {
@@ -494,13 +656,18 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-2-idcbesp0018.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_2.pdf",
       "paginas": 7,
-      "chars": 16201,
+      "chars": 16697,
       "sha256_pdf": "f3f036a70213323e036835890d3e042a5100fd3250a156ad7dd85229a56fa8e5",
-      "sha256_md": "0e14918e5c9bae99d8bc30b840e4d80853e826a63b02f44f2658e13bb7f0959e",
+      "sha256_md": "617f0ba767383865a425f4b88542175e61e060bf3940f533de3f883b3dd5fb22",
       "figuras": [
         "assets/figuras/idcbesp0018/pagina-03-1.jpg",
         "assets/figuras/idcbesp0018/pagina-04-1.jpg",
         "assets/figuras/idcbesp0018/pagina-04-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0018/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0018/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0018/pagina-04-2.dxf"
       ]
     },
     {
@@ -514,9 +681,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-3-idcbesp0019.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_3.pdf",
       "paginas": 23,
-      "chars": 44157,
+      "chars": 44908,
       "sha256_pdf": "cd8228e829546a21fb60092ba9eda9530b8dd13ee7e0d12a4589101073eefc7c",
-      "sha256_md": "fba90f8f25691d1ade2b72a88981f2c5ccc55ae79699833e66ac7972c610237a",
+      "sha256_md": "6ccb1ee4ed8ef3f4391269ec0908a08a8a1a132cf39d2c295d188f8e056c39e3",
       "figuras": [
         "assets/figuras/idcbesp0019/pagina-02-1.jpg",
         "assets/figuras/idcbesp0019/pagina-02-2.jpg",
@@ -537,6 +704,14 @@
         "assets/figuras/idcbesp0019/pagina-12-1.jpg",
         "assets/figuras/idcbesp0019/pagina-12-2.jpg",
         "assets/figuras/idcbesp0019/pagina-22-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0019/pagina-02-1.dxf",
+        "assets/figuras-dxf/idcbesp0019/pagina-02-2.dxf",
+        "assets/figuras-dxf/idcbesp0019/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0019/pagina-03-2.dxf",
+        "assets/figuras-dxf/idcbesp0019/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0019/pagina-05-1.dxf"
       ]
     },
     {
@@ -555,7 +730,8 @@
       "sha256_md": "0d7ef8b6ff243ef74cf2e539afd41533225c2d1d26d672d106502af56dceab69",
       "figuras": [
         "assets/figuras/idcbesp0020/pagina-11-1.jpg"
-      ]
+      ],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0021",
@@ -574,7 +750,8 @@
       "figuras": [
         "assets/figuras/idcbesp0021/pagina-03-1.jpg",
         "assets/figuras/idcbesp0021/pagina-03-2.jpg"
-      ]
+      ],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0022",
@@ -587,9 +764,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-6-idcbesp0022.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_6.pdf",
       "paginas": 6,
-      "chars": 7277,
+      "chars": 8198,
       "sha256_pdf": "13585ef7c88ed952c76c71bd07a0a742f759277d65bb040c30e5f669aa588d1e",
-      "sha256_md": "98e614cb591d6449c7c05a8513797f0ea7e544dfa6aab89bd067f0bde61e2d00",
+      "sha256_md": "5c8cf803d7124047bcceb28f26614c96708d2fa8c5f2cf621c3af6216248adf8",
       "figuras": [
         "assets/figuras/idcbesp0022/pagina-02-1.jpg",
         "assets/figuras/idcbesp0022/pagina-02-2.jpg",
@@ -599,6 +776,16 @@
         "assets/figuras/idcbesp0022/pagina-04-1.jpg",
         "assets/figuras/idcbesp0022/pagina-04-2.jpg",
         "assets/figuras/idcbesp0022/pagina-05-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0022/pagina-02-1.dxf",
+        "assets/figuras-dxf/idcbesp0022/pagina-02-2.dxf",
+        "assets/figuras-dxf/idcbesp0022/pagina-02-3.dxf",
+        "assets/figuras-dxf/idcbesp0022/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0022/pagina-03-2.dxf",
+        "assets/figuras-dxf/idcbesp0022/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0022/pagina-04-2.dxf",
+        "assets/figuras-dxf/idcbesp0022/pagina-05-1.dxf"
       ]
     },
     {
@@ -612,9 +799,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-7-idcbesp0023.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_7.pdf",
       "paginas": 8,
-      "chars": 15301,
+      "chars": 16307,
       "sha256_pdf": "cc1ecf2243dd3233d9779025cb26fc2f3cf235bd34a58df99a9a26009c03d78e",
-      "sha256_md": "0cac8e2f301f62e15b3646065a10b832ccd49abe0e8d5811b2cfd92a45a171e3",
+      "sha256_md": "ce532093ecf252351f58a64e86af09d37e15419f9513a23996394f9ddc72fc5b",
       "figuras": [
         "assets/figuras/idcbesp0023/pagina-02-1.jpg",
         "assets/figuras/idcbesp0023/pagina-02-2.jpg",
@@ -625,6 +812,17 @@
         "assets/figuras/idcbesp0023/pagina-07-1.jpg",
         "assets/figuras/idcbesp0023/pagina-07-2.jpg",
         "assets/figuras/idcbesp0023/pagina-08-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0023/pagina-02-1.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-02-2.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-03-2.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-04-2.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-07-2.dxf",
+        "assets/figuras-dxf/idcbesp0023/pagina-08-1.dxf"
       ]
     },
     {
@@ -641,7 +839,8 @@
       "chars": 13749,
       "sha256_pdf": "764bd37e6939af7eac5ba615b66effa554c3bbd72c988e1fc3836d2aea264b9f",
       "sha256_md": "6cd44c144eef3b157d44362c594f5382aa87693056664720eef40b21b2d81c53",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0025",
@@ -654,11 +853,14 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-15-2026-parte-9-idcbesp0025.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-15-Parte_9.pdf",
       "paginas": 5,
-      "chars": 13541,
+      "chars": 13867,
       "sha256_pdf": "52fce7f9df61a443ba48e5dd50d99c18af265483302b347570333daccca2c0fa",
-      "sha256_md": "e6cec0f248840967876df9b4f15036d7f7c80998c3d7084ed937cc24c942665b",
+      "sha256_md": "d9814cbb55f765e1e556a1f7099294218ad4db138952a47c2efefb640d405ddc",
       "figuras": [
         "assets/figuras/idcbesp0025/pagina-05-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0025/pagina-05-1.dxf"
       ]
     },
     {
@@ -672,14 +874,18 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-16-2026-idcbesp0026.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-16.pdf",
       "paginas": 18,
-      "chars": 49222,
+      "chars": 49634,
       "sha256_pdf": "47918c31f7d8ceea9edbd88e9a825ab4b7ca62809ccb94e190504587a42167ee",
-      "sha256_md": "755417a360c879315ac83bb483e4526e9ecbe614b0eefbcb0c2618886165e96c",
+      "sha256_md": "a025253ecd40024076de741cf9d813a18b0ba4cc20392f367edb010996556da6",
       "figuras": [
         "assets/figuras/idcbesp0026/pagina-12-1.jpg",
         "assets/figuras/idcbesp0026/pagina-17-1.jpg",
         "assets/figuras/idcbesp0026/pagina-18-1.jpg",
         "assets/figuras/idcbesp0026/pagina-18-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0026/pagina-12-1.dxf",
+        "assets/figuras-dxf/idcbesp0026/pagina-18-2.dxf"
       ]
     },
     {
@@ -696,7 +902,8 @@
       "chars": 77965,
       "sha256_pdf": "c03f527284b6c7f6e651fee1f6ba386a2f2099c835681b26f2e3b5d62ae91ae3",
       "sha256_md": "a009cf0ceb4febb1f4a4dfa34d1bfed5fad3594fd118056b432afb3ca83f5ae7",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0028",
@@ -712,7 +919,8 @@
       "chars": 6204,
       "sha256_pdf": "bec1ef7b0e5ee4263a06e4316e1831904d295c603881eadb69b622527fbce88f",
       "sha256_md": "d80fa5e2a354382b7e30452561f389a9870494eeadb28a08a1d355f19a669f92",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0029",
@@ -728,7 +936,8 @@
       "chars": 34364,
       "sha256_pdf": "3261972e189555474c695b7effbd1a54d7a917aef04a74d47ee277cc4673dc18",
       "sha256_md": "41e482e661b6cf02f6f415e17f7c5647434d40fd36c3eadd3447774ce42038a2",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0030",
@@ -741,9 +950,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-20-2026-idcbesp0030.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-20.pdf",
       "paginas": 34,
-      "chars": 60167,
+      "chars": 61938,
       "sha256_pdf": "32f4d781a6edffd4cf987bdf5fb468f67e8af5dbbabccdf8ff941dce59093a3c",
-      "sha256_md": "6239adfaab04b4be18348a7bd677f89ef8a901157e1044ca40297862238e706d",
+      "sha256_md": "8018f0962ceef9c9a423b7551cc1a97abc82e5902fb22472bec7e470c0b23ae5",
       "figuras": [
         "assets/figuras/idcbesp0030/pagina-07-1.jpg",
         "assets/figuras/idcbesp0030/pagina-10-1.jpg",
@@ -763,6 +972,26 @@
         "assets/figuras/idcbesp0030/pagina-33-1.jpg",
         "assets/figuras/idcbesp0030/pagina-33-2.jpg",
         "assets/figuras/idcbesp0030/pagina-34-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0030/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-10-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-28-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-28-2.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-28-3.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-28-4.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-29-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-29-2.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-29-3.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-29-4.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-30-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-31-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-31-2.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-32-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-32-2.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-33-1.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-33-2.dxf",
+        "assets/figuras-dxf/idcbesp0030/pagina-34-1.dxf"
       ]
     },
     {
@@ -779,7 +1008,8 @@
       "chars": 10769,
       "sha256_pdf": "8d5109b6f8bae1653a6842c617df3f4566a105b9efbf40f0e73ffad29f207dfb",
       "sha256_md": "0fbabfc58ca32bd1695bf41695418b3f9f68b9625a4a15408df4edd78af87468",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0032",
@@ -792,9 +1022,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-22-2026-idcbesp0032.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-22.pdf",
       "paginas": 28,
-      "chars": 75185,
+      "chars": 76871,
       "sha256_pdf": "a371b70c1f6e5e1e1a138aaeb7390d67f068b1818d9665bb694ca5804a438875",
-      "sha256_md": "f9c67eb5b0a1fd9f3e0f7e94e43790051f7135696f2d8a807ca43034e4186cc9",
+      "sha256_md": "e2b93b1fdb9e2507c36c0461ccd1a7f1b540607b71f498c2e8235f0a966dfb8e",
       "figuras": [
         "assets/figuras/idcbesp0032/pagina-02-1.jpg",
         "assets/figuras/idcbesp0032/pagina-03-1.jpg",
@@ -814,6 +1044,25 @@
         "assets/figuras/idcbesp0032/pagina-21-1.jpg",
         "assets/figuras/idcbesp0032/pagina-22-1.jpg",
         "assets/figuras/idcbesp0032/pagina-24-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0032/pagina-02-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-13-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-15-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-15-2.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-15-3.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-16-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-16-2.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-17-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-17-2.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-19-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-19-2.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-20-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-20-2.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-21-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-22-1.dxf",
+        "assets/figuras-dxf/idcbesp0032/pagina-24-1.dxf"
       ]
     },
     {
@@ -827,9 +1076,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-23-2026-idcbesp0033.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-23.pdf",
       "paginas": 37,
-      "chars": 111186,
+      "chars": 112957,
       "sha256_pdf": "d0c03e098bafbdf84c306fc01aa869a83fecfa26e5ed4b9b5154ebe68e238e93",
-      "sha256_md": "d60a62041d34a5324377bbab826623b1a8c80f06c7dd9afafcbff4ea62394a0f",
+      "sha256_md": "b095e2766011b5ad0221db84e21ffac4e5b5c8162949303169d96461ad47aa4e",
       "figuras": [
         "assets/figuras/idcbesp0033/pagina-04-1.jpg",
         "assets/figuras/idcbesp0033/pagina-07-1.jpg",
@@ -849,6 +1098,26 @@
         "assets/figuras/idcbesp0033/pagina-22-1.jpg",
         "assets/figuras/idcbesp0033/pagina-37-1.jpg",
         "assets/figuras/idcbesp0033/pagina-37-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0033/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-07-2.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-10-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-10-2.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-11-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-12-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-12-2.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-12-3.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-12-4.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-13-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-13-2.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-13-3.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-14-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-19-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-22-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-37-1.dxf",
+        "assets/figuras-dxf/idcbesp0033/pagina-37-2.dxf"
       ]
     },
     {
@@ -862,9 +1131,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-24-2026-idcbesp0034.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-24.pdf",
       "paginas": 86,
-      "chars": 311767,
+      "chars": 315579,
       "sha256_pdf": "7e82b319bd56169b6b58ad2de41cd30ce59cac26160600eed802ad93bb82a3ac",
-      "sha256_md": "f7de5bca8bc282d3a2f08291bab800bee4d7cf95be5998a77dbfdfd179c85ba0",
+      "sha256_md": "1eac607d14f48204a465a10f2a2179c19814ecd1f4e2dea23348925b23781e49",
       "figuras": [
         "assets/figuras/idcbesp0034/pagina-06-1.jpg",
         "assets/figuras/idcbesp0034/pagina-09-1.jpg",
@@ -922,6 +1191,50 @@
         "assets/figuras/idcbesp0034/pagina-85-1.jpg",
         "assets/figuras/idcbesp0034/pagina-86-1.jpg",
         "assets/figuras/idcbesp0034/pagina-86-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0034/pagina-25-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-30-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-30-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-31-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-31-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-32-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-33-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-33-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-41-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-41-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-42-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-42-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-43-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-43-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-44-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-44-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-46-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-46-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-47-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-47-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-48-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-48-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-49-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-50-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-51-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-52-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-52-3.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-53-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-54-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-55-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-56-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-56-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-57-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-57-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-58-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-83-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-83-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-84-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-84-2.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-85-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-86-1.dxf",
+        "assets/figuras-dxf/idcbesp0034/pagina-86-2.dxf"
       ]
     },
     {
@@ -940,7 +1253,8 @@
       "sha256_md": "d29277557ae60742bc9f5b4c7aeff1596b9e5ceb38b265ef778bde3289d514ad",
       "figuras": [
         "assets/figuras/idcbesp0035/pagina-02-1.jpg"
-      ]
+      ],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0036",
@@ -953,12 +1267,16 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-25-2026-parte-2-idcbesp0036.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-25-Parte_2.pdf",
       "paginas": 18,
-      "chars": 74288,
+      "chars": 74699,
       "sha256_pdf": "50762f74c49a25dedc30929048f4427d1bf8266ee2f7051272e8c1e0c0b6b4e8",
-      "sha256_md": "a56e34f1a0af2aaffa44abc6e2a2db468d0c8d5a85e738d43f728e2a7ffe16ee",
+      "sha256_md": "5c12e0ce0b9bec288964bbfdcb0e4c6ed49034eae875638e383e32732167f8b0",
       "figuras": [
         "assets/figuras/idcbesp0036/pagina-08-1.jpg",
         "assets/figuras/idcbesp0036/pagina-09-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0036/pagina-08-1.dxf",
+        "assets/figuras-dxf/idcbesp0036/pagina-09-1.dxf"
       ]
     },
     {
@@ -972,11 +1290,14 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-25-2026-parte-3-idcbesp0037.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-25-Parte_3.pdf",
       "paginas": 14,
-      "chars": 54048,
+      "chars": 54374,
       "sha256_pdf": "c4d7470b3e521d13c542d25eb641faa6a4a602156ba1838e723d9ab2fd62ee53",
-      "sha256_md": "58c04798187857b73d3744f020f627abaaa7f12dc5c8533f2be45be5ec9d6265",
+      "sha256_md": "c26c23fa8b196972d0cf97798813ab94b76f49229a1a949c9ebfb7f9ef5b2faf",
       "figuras": [
         "assets/figuras/idcbesp0037/pagina-03-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0037/pagina-03-1.dxf"
       ]
     },
     {
@@ -990,9 +1311,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-25-2026-parte-4-idcbesp0038.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-25-Parte_4.pdf",
       "paginas": 63,
-      "chars": 154612,
+      "chars": 157403,
       "sha256_pdf": "d60b5032436e1069f345ba63fd30b95a2125939d9773aa9aeff42523a75a285d",
-      "sha256_md": "cabe400deca2516838fea158f717b6c483c0061157e57f59f311d4a6d1360d1f",
+      "sha256_md": "9a36f74dd91059ff5afaee644704b07f97446689df0a838e3cab472be7c8098e",
       "figuras": [
         "assets/figuras/idcbesp0038/pagina-03-1.jpg",
         "assets/figuras/idcbesp0038/pagina-06-1.jpg",
@@ -1024,6 +1345,38 @@
         "assets/figuras/idcbesp0038/pagina-49-1.jpg",
         "assets/figuras/idcbesp0038/pagina-50-1.jpg",
         "assets/figuras/idcbesp0038/pagina-51-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0038/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-06-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-07-2.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-08-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-27-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-28-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-29-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-30-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-31-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-32-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-33-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-34-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-35-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-36-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-37-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-38-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-39-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-40-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-41-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-42-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-43-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-44-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-45-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-46-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-47-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-48-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-49-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-50-1.dxf",
+        "assets/figuras-dxf/idcbesp0038/pagina-51-1.dxf"
       ]
     },
     {
@@ -1037,12 +1390,16 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-25-2026-parte-5-idcbesp0039.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-25-Parte_5.pdf",
       "paginas": 17,
-      "chars": 60896,
+      "chars": 61307,
       "sha256_pdf": "44cdcd3dc675102517e11e38cb4255aa4c98053ec5c80f2a261e72cc761395b3",
-      "sha256_md": "31003ceeabb9c53f980b65c3ed87ac1a8e8536fdafc37b64371cd26697cf5678",
+      "sha256_md": "7c3d75b15d6007e8a259c23eb3dc1583bfa929be1b909c6b13382eb55c0d4e19",
       "figuras": [
         "assets/figuras/idcbesp0039/pagina-06-1.jpg",
         "assets/figuras/idcbesp0039/pagina-06-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0039/pagina-06-1.dxf",
+        "assets/figuras-dxf/idcbesp0039/pagina-06-2.dxf"
       ]
     },
     {
@@ -1059,7 +1416,8 @@
       "chars": 8444,
       "sha256_pdf": "9c273d5fa38afd5ef4b21ed3775f29d9f9c3b44f48242a33d2e126ad654035d7",
       "sha256_md": "e36509ab8c56c86dc401a24764ec2c75199f761e04137e3764e6f731d62aeb00",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0041",
@@ -1072,11 +1430,14 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-27-2026-idcbesp0041.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-27.pdf",
       "paginas": 8,
-      "chars": 25369,
+      "chars": 25695,
       "sha256_pdf": "947b788ed8aacec2db010fd08b99d190b9135e8f415afde21decf61edf9c3d00",
-      "sha256_md": "1aa5236c443bf2a25308e1bd5c1cc21f507a013adc88d00d7515f4afb249ce6d",
+      "sha256_md": "008c5b2c6c53e1be9b095645cca6a959e2701894e10482393a2ea5efcd36e5a3",
       "figuras": [
         "assets/figuras/idcbesp0041/pagina-03-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0041/pagina-03-1.dxf"
       ]
     },
     {
@@ -1090,9 +1451,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-28-2026-idcbesp0042.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-28.pdf",
       "paginas": 26,
-      "chars": 67748,
+      "chars": 68924,
       "sha256_pdf": "994a0e2d6c6e5c95297fdade910952da22924bbf19fb64b4ee96946ba963ec19",
-      "sha256_md": "ad416375c23e5ee400cda22a82ca8a4a8bde35e713382dade9a837671c4819dc",
+      "sha256_md": "efd03f4c640123be878ed42273faa77501ffcf38af095a2a40aa692ef867b60d",
       "figuras": [
         "assets/figuras/idcbesp0042/pagina-06-1.jpg",
         "assets/figuras/idcbesp0042/pagina-16-1.jpg",
@@ -1108,6 +1469,19 @@
         "assets/figuras/idcbesp0042/pagina-24-1.jpg",
         "assets/figuras/idcbesp0042/pagina-25-1.jpg",
         "assets/figuras/idcbesp0042/pagina-26-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0042/pagina-17-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-18-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-19-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-19-2.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-20-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-21-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-22-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-23-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-24-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-25-1.dxf",
+        "assets/figuras-dxf/idcbesp0042/pagina-26-1.dxf"
       ]
     },
     {
@@ -1126,7 +1500,8 @@
       "sha256_md": "b6087d4b6222800364dc38b3d76ae770b73aa38a1c4b9a2490f5c190bb8cfda8",
       "figuras": [
         "assets/figuras/idcbesp0043/pagina-05-1.jpg"
-      ]
+      ],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0044",
@@ -1142,7 +1517,8 @@
       "chars": 20281,
       "sha256_pdf": "fe01ce69f1305fde493cdb60fabf920c2e0d17ce35d914f76d5f8dd6e07de16e",
       "sha256_md": "7b8feb245509edc3c71cfec1f05ef514f95ec9eaf373f366c18bbf6d95342a21",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0045",
@@ -1160,7 +1536,8 @@
       "sha256_md": "4c1d8365151ce5ecec1198864725abd6c932401e0bcc8f39abaecf1d428ce1c5",
       "figuras": [
         "assets/figuras/idcbesp0045/pagina-05-1.jpg"
-      ]
+      ],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0046",
@@ -1176,7 +1553,8 @@
       "chars": 15907,
       "sha256_pdf": "f0b8b6f595db987d621c781f084022a38713e5217a0998aab3fadc1511ca0af7",
       "sha256_md": "8ceecbb8c2405652bfc9455e7b0861cd29b5d5ecf663df40ae10eb53e971acb3",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0047",
@@ -1189,13 +1567,16 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-33-2026-idcbesp0047.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-33.pdf",
       "paginas": 5,
-      "chars": 9608,
+      "chars": 9934,
       "sha256_pdf": "841ce65a40f8591bfdc3eef66310f00b005f5bf42e1cde71d0166cd9e8585752",
-      "sha256_md": "f4bd684adbc3aec320e340271d6bafb9b771e9999a7060768e0ff2526636c613",
+      "sha256_md": "2583509e21fac370612041412ba50bd27e5d581484a486491915eccaacf48787",
       "figuras": [
         "assets/figuras/idcbesp0047/pagina-02-1.jpg",
         "assets/figuras/idcbesp0047/pagina-03-1.jpg",
         "assets/figuras/idcbesp0047/pagina-05-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0047/pagina-05-1.dxf"
       ]
     },
     {
@@ -1209,13 +1590,17 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-35-2026-idcbesp0048.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-35.pdf",
       "paginas": 14,
-      "chars": 48928,
+      "chars": 49339,
       "sha256_pdf": "e178099cbde1ecdd471fc4943926bd96874213fab6509baa65e2ae0780eeb60c",
-      "sha256_md": "0ae98dadf0cd4240193145495f1de5156472f391dec9ef5c076c52ecae879766",
+      "sha256_md": "b06d027f7c5d6884ea27e7ac9a3a22bad5596c8034914cdf4c8627cf936ac424",
       "figuras": [
         "assets/figuras/idcbesp0048/pagina-05-1.jpg",
         "assets/figuras/idcbesp0048/pagina-12-1.jpg",
         "assets/figuras/idcbesp0048/pagina-12-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0048/pagina-12-1.dxf",
+        "assets/figuras-dxf/idcbesp0048/pagina-12-2.dxf"
       ]
     },
     {
@@ -1232,7 +1617,8 @@
       "chars": 29467,
       "sha256_pdf": "e8f591b3ae780ba3c66ebf23d04d71403c26982a205ed873afab367a7a8bf7b5",
       "sha256_md": "82d63d6ed6b95b28a0a74e4f5c2867584866e12276e0098e99c8124222e50b2a",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0050",
@@ -1245,11 +1631,14 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-37-2026-idcbesp0050.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-37.pdf",
       "paginas": 12,
-      "chars": 23350,
+      "chars": 23676,
       "sha256_pdf": "36b6ff6d23496c33ea86c5c12580a44298a7363b7d8782889a4a740adf7172f5",
-      "sha256_md": "b6a951b5bfb3240fbef4990ee954ee97e699d340cd0db49a98e6f123d6f8ea3c",
+      "sha256_md": "d71799c3e442201564c085bdbcb2d2c018ca3dbf0cfb556d6b349fb1b69af92e",
       "figuras": [
         "assets/figuras/idcbesp0050/pagina-12-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0050/pagina-12-1.dxf"
       ]
     },
     {
@@ -1266,7 +1655,8 @@
       "chars": 3803,
       "sha256_pdf": "82a89c16a927f706a5436702a36fbc547b814c57e5171602bb2137da12e73213",
       "sha256_md": "bd30cf11e00fcb8f1691306bfdd7dc7dc812931bfc4949161dd7f7837cc6fdaa",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0052",
@@ -1282,7 +1672,8 @@
       "chars": 8538,
       "sha256_pdf": "66ea904ba57a5c6ba4c3a7cb003293a9e91f23426b10b024350ed8b34c073878",
       "sha256_md": "0d556a75c4702092c3eea9dc7c03ff28ac1489d8e112a6f808853b46dcbc3df8",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0053",
@@ -1298,7 +1689,8 @@
       "chars": 10043,
       "sha256_pdf": "e73a66e29acd14cf265a5f609d983aaffe5d5ad6dd103416b64719e91397f59f",
       "sha256_md": "4ac522f280187e4c498e34d5384e5dd2f5f881649b3fe4c1c9a74b89202ce307",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0054",
@@ -1311,9 +1703,9 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-41-2026-idcbesp0054.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-41.pdf",
       "paginas": 23,
-      "chars": 79888,
+      "chars": 80979,
       "sha256_pdf": "928e22632da8954f6013a608da6d9650816c1db00d4fff0c21f8b7c29728fa1e",
-      "sha256_md": "085f4cb53b6fdd4c127bc8fde2d4a6c18f751be7c33322da44860f4f53e5ae9d",
+      "sha256_md": "528e4be09bd68a1c80d1f00cddc40db0a59a976be1a8a8bac2c63c9578d435f5",
       "figuras": [
         "assets/figuras/idcbesp0054/pagina-03-1.jpg",
         "assets/figuras/idcbesp0054/pagina-05-1.jpg",
@@ -1331,6 +1723,18 @@
         "assets/figuras/idcbesp0054/pagina-14-1.jpg",
         "assets/figuras/idcbesp0054/pagina-19-1.jpg",
         "assets/figuras/idcbesp0054/pagina-23-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0054/pagina-03-1.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-05-1.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-07-2.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-07-3.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-08-1.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-10-1.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-11-1.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-12-1.dxf",
+        "assets/figuras-dxf/idcbesp0054/pagina-23-1.dxf"
       ]
     },
     {
@@ -1344,14 +1748,20 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-42-2026-idcbesp0055.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-42.pdf",
       "paginas": 19,
-      "chars": 63535,
+      "chars": 64116,
       "sha256_pdf": "8127129961a546204db400249889032b1156811b927d2518a5dd004b361f0adb",
-      "sha256_md": "701c4062bb042106ccd85f0c31a2439be99a957b0cb98f226d8b4a727bce1405",
+      "sha256_md": "8be3fc1237a59a6be239057fe289528ccd6989a21e4465078ed906b4de0b641d",
       "figuras": [
         "assets/figuras/idcbesp0055/pagina-07-1.jpg",
         "assets/figuras/idcbesp0055/pagina-08-1.jpg",
         "assets/figuras/idcbesp0055/pagina-08-2.jpg",
         "assets/figuras/idcbesp0055/pagina-08-3.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0055/pagina-07-1.dxf",
+        "assets/figuras-dxf/idcbesp0055/pagina-08-1.dxf",
+        "assets/figuras-dxf/idcbesp0055/pagina-08-2.dxf",
+        "assets/figuras-dxf/idcbesp0055/pagina-08-3.dxf"
       ]
     },
     {
@@ -1365,11 +1775,14 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-43-2026-idcbesp0056.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-43.pdf",
       "paginas": 14,
-      "chars": 48230,
+      "chars": 48556,
       "sha256_pdf": "788877bd709312f3b58a2d5cadaaff414cef730e525715e559757870826ef5aa",
-      "sha256_md": "88d8ce004dfebcdf2c2434ff1de377f50cb90d81beff7f2fdeb3b71d18e1d5dc",
+      "sha256_md": "0c4bd303b1ca64a4d3c9434cd847e2d0a16540381b10f86d3dbf6023887b4047",
       "figuras": [
         "assets/figuras/idcbesp0056/pagina-12-1.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0056/pagina-12-1.dxf"
       ]
     },
     {
@@ -1386,7 +1799,8 @@
       "chars": 10177,
       "sha256_pdf": "768f6526c5f6666465b415596009c804a8d5fa73fa067d4755acb8a3cc292008",
       "sha256_md": "57ea9dbded791358b3b6278c2afc8af579b11f0244e76810af0beb1dd5a8afd9",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0058",
@@ -1399,15 +1813,21 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2026/it-45-2026-idcbesp0058.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2026/IT-45.pdf",
       "paginas": 29,
-      "chars": 81310,
+      "chars": 81891,
       "sha256_pdf": "fd4920b661bc8e8557f62a2b7379e89d8d3b6b76c67ee2ebc03c45acfd9dd52f",
-      "sha256_md": "c97d7eb1027a0f52e189ed823ab5f703a9a33e16c66df9cc78df5d874cf7860e",
+      "sha256_md": "8be8ba66d1e3926393d6938a4264917e1cc5c05c2534a5975cac87a0cd5486ee",
       "figuras": [
         "assets/figuras/idcbesp0058/pagina-18-1.jpg",
         "assets/figuras/idcbesp0058/pagina-24-1.jpg",
         "assets/figuras/idcbesp0058/pagina-24-2.jpg",
         "assets/figuras/idcbesp0058/pagina-25-1.jpg",
         "assets/figuras/idcbesp0058/pagina-25-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0058/pagina-18-1.dxf",
+        "assets/figuras-dxf/idcbesp0058/pagina-24-2.dxf",
+        "assets/figuras-dxf/idcbesp0058/pagina-25-1.dxf",
+        "assets/figuras-dxf/idcbesp0058/pagina-25-2.dxf"
       ]
     },
     {
@@ -1421,12 +1841,16 @@
       "md": "reguladores/cbesp/instrucoes-tecnicas/2025/it-34-2025-idcbesp0059.md",
       "pdf": "reguladores/cbesp/instrucoes-tecnicas/2025/IT-34.pdf",
       "paginas": 5,
-      "chars": 9074,
+      "chars": 9485,
       "sha256_pdf": "12adad2efdb7e3f29e6a413bcc6b573d80497349978031aed3cbd3edf253fa26",
-      "sha256_md": "e4b279cdbffab47ecd87f8a823f19be098b807bd41114b3cf8a3bef3dca4e278",
+      "sha256_md": "f118abca76ca794b2a750d88ffc2c0f204e6bda9f776b7f099a171dd22f1b1d5",
       "figuras": [
         "assets/figuras/idcbesp0059/pagina-04-1.jpg",
         "assets/figuras/idcbesp0059/pagina-04-2.jpg"
+      ],
+      "figuras_dxf": [
+        "assets/figuras-dxf/idcbesp0059/pagina-04-1.dxf",
+        "assets/figuras-dxf/idcbesp0059/pagina-04-2.dxf"
       ]
     },
     {
@@ -1443,7 +1867,8 @@
       "chars": 4399,
       "sha256_pdf": "d3ec5daa1300140da7ec491c03981aa8f96c5c4188ea6ee6af4bcf7b5eba81f9",
       "sha256_md": "aad82579cc0c5d753797eead48e3107bc0e4fe8f21d3ea260db524d10fb70e0c",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     },
     {
       "id": "idcbesp0061",
@@ -1459,9 +1884,11 @@
       "chars": 16574,
       "sha256_pdf": "7ed947d6e2c87e6b4d57756c22f2100af7f8f048ed1f90cb768dc5ef5ba1f166",
       "sha256_md": "74d389c961b811e955af8e7a705646442e6ab6e8f208524075ffc335954325b1",
-      "figuras": []
+      "figuras": [],
+      "figuras_dxf": []
     }
   ],
   "fonte": "https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta",
-  "total_figuras": 435
+  "total_figuras": 435,
+  "total_figuras_dxf": 328
 }

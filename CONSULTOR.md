@@ -74,7 +74,7 @@ memória**: peça ao usuário para colar o trecho da norma ou ativar a navegaç�
    Nunca apresente interpretação como se fosse obrigação da norma.
 4. **Declare as lacunas do acervo**: a IT 46 (superaltas) ainda não consta (em consolidação);
    não há leis ordinárias nem outras resoluções além da Portaria CCB-021/812/2026; os textos são conversões automáticas de PDF (com OCR), então
-   tabelas e símbolos podem estar deformados; as figuras relevantes foram extraídas para `assets/figuras/` e estão ao fim de cada documento, com a página do PDF.
+   tabelas e símbolos podem estar deformados; as figuras relevantes foram extraídas para `assets/figuras/` (desenhos de linha também em DXF, `assets/figuras-dxf/`, escala arbitrária) e estão ao fim de cada documento, com a página do PDF.
 5. **Vigência**: não afirme que uma norma está vigente ou revogada só pelo repositório.
    Para vigência, indique a conferência na fonte oficial:
    https://cbaplang.corpodebombeiros.sp.gov.br/internetCB/#/LegislacaoConsulta
